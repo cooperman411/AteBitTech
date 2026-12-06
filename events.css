@@ -35,3 +35,13 @@
 .events-footer{text-align:center;padding:2rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--border);max-width:700px;margin:2rem auto 0}
 .events-footer a{margin:0 4px}
 @media(max-width:760px){.upcoming-strip,.events-page{padding-left:20px;padding-right:20px}.upcoming-strip{padding-top:12px;padding-bottom:16px}.upcoming-heading{align-items:flex-start;flex-direction:column;gap:3px}.upcoming-grid{grid-template-columns:1fr}.event-filters{align-items:stretch}.event-filter-buttons{width:100%}.event-filter-buttons button{flex:1 1 auto}.event-filters label{margin-top:4px}.event-filters select{width:100%}}
+
+/* Homepage event row */
+.upcoming-grid{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 24px)/3);grid-template-columns:none;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:thin;padding-bottom:6px}
+.upcoming-grid .event-card{scroll-snap-align:start}
+.event-scroll-controls{display:flex;align-items:center;justify-content:flex-end;gap:8px;margin-top:8px;color:var(--muted);font-size:.85rem}
+.event-scroll-controls[hidden]{display:none}
+.event-scroll-controls span{margin-right:auto}
+.event-scroll-controls button{min-width:40px;min-height:40px;border:1px solid var(--control-border);border-radius:5px;background:var(--card);color:var(--fg);font-size:1.15rem;cursor:pointer}
+.event-scroll-controls button:disabled{opacity:.4;cursor:default}
+@media(max-width:760px){.upcoming-grid{grid-auto-columns:min(85%, 340px)}}

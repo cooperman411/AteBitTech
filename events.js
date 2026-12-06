@@ -33,6 +33,17 @@
       .sort((a, b) => a.startDate.localeCompare(b.startDate) || a.name.localeCompare(b.name));
   }
 
+  function homeUpcoming(events, now = new Date()) {
+    const upcoming = upcomingConfirmed(events, now);
+    const withinWindow = upcoming.filter(event => {
+      const today = isoDateInZone(now, event.timeZone || "UTC");
+      const cutoff = new Date(today + "T12:00:00Z");
+      cutoff.setUTCDate(cutoff.getUTCDate() + 90);
+      return event.startDate <= cutoff.toISOString().slice(0, 10);
+    });
+    return upcoming.slice(0, Math.max(3, withinWindow.length));
+  }
+
   function datesToBeAnnounced(events, now = new Date()) {
     return events.filter(event => event.scheduleStatus === "tba" &&
       (!event.endDate || event.endDate >= isoDateInZone(now, event.timeZone || "UTC")))
@@ -75,7 +86,7 @@
     return link;
   }
 
-  const api = { isoDateInZone, displayDate, eventDateLabel, isUpcoming, upcomingConfirmed, datesToBeAnnounced, matches, locationLabel };
+  const api = { isoDateInZone, displayDate, eventDateLabel, isUpcoming, upcomingConfirmed, homeUpcoming, datesToBeAnnounced, matches, locationLabel };
   root.AteBitEvents = api;
   if (typeof document === "undefined") return;
 
@@ -92,19 +103,59 @@
     }
   }
 
+  let homeSignature = null;
   function renderHome(events) {
     const target = document.getElementById("upcoming-events");
     if (!target) return;
+    const upcoming = homeUpcoming(events);
+    const signature = JSON.stringify(upcoming);
+    if (signature === homeSignature) return;
+    homeSignature = signature;
+    const previousScroll = target.scrollLeft;
     target.replaceChildren();
-    const upcoming = upcomingConfirmed(events).slice(0, 3);
+    let controls = document.getElementById("event-scroll-controls");
+    if (!controls) {
+      controls = document.createElement("div");
+      controls.id = "event-scroll-controls";
+      controls.className = "event-scroll-controls";
+      const hint = document.createElement("span");
+      hint.textContent = "Swipe or use arrows for more events";
+      controls.append(hint);
+      for (const [label, direction, symbol] of [["Previous events", -1, "←"], ["Next events", 1, "→"]]) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = symbol;
+        button.setAttribute("aria-label", label);
+        button.setAttribute("aria-controls", "upcoming-events");
+        button.addEventListener("click", () => {
+          const card = target.querySelector(".event-card");
+          const distance = card ? card.getBoundingClientRect().width + 12 : target.clientWidth;
+          target.scrollBy({ left: direction * distance, behavior: "smooth" });
+        });
+        controls.append(button);
+      }
+      target.after(controls);
+      const updateControls = () => {
+        const buttons = controls.querySelectorAll("button");
+        const max = target.scrollWidth - target.clientWidth;
+        controls.hidden = max <= 1;
+        buttons[0].disabled = target.scrollLeft <= 1;
+        buttons[1].disabled = target.scrollLeft >= max - 1;
+      };
+      target.addEventListener("scroll", updateControls, { passive: true });
+      window.addEventListener("resize", updateControls);
+      controls.updateControls = updateControls;
+    }
     if (!upcoming.length) {
       const message = document.createElement("p");
       message.className = "event-empty";
       message.textContent = "No upcoming events are currently listed.";
       target.append(message);
-      return;
+    } else {
+      upcoming.forEach(event => target.append(makeCard(event, true)));
     }
-    upcoming.forEach(event => target.append(makeCard(event, true)));
+    target.scrollLeft = previousScroll;
+    controls.updateControls();
   }
 
   function renderPage(data) {
