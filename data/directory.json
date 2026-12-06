@@ -226,7 +226,7 @@
   },
   {
     "Name": "Addict Magazines (Discord)",
-    "URL": "https://discord.gg/addict-magazines",
+    "URL": "https://discord.com/invite/addict-magazines",
     "Description": "Active Discord community for retro computing magazine enthusiasts. Discussions cover classic publications, scans, preservation, and magazine history.",
     "Category": "Communities & Forums",
     "Brands": "Commodore, Amiga, Atari, PC, Sinclair/ZX",
@@ -460,7 +460,7 @@
   },
   {
     "Name": "Analogue (X)",
-    "URL": "https://twitter.com/analogue",
+    "URL": "https://x.com/analogue",
     "Description": "Analogue’s official X account announces products that celebrate video-game history, including Analogue 3D, an FPGA-based Nintendo 64 system designed for modern 4K displays.",
     "Category": "Emulation & FPGA, Hardware & Parts, YouTube & Social Channels",
     "Brands": "Various",
@@ -748,7 +748,7 @@
   },
   {
     "Name": "AwesomeDolphin",
-    "URL": "https://github.com/awesomedolphin/megaagi/",
+    "URL": "https://github.com/KeithHenrickson-Retro/MegaAGI",
     "Description": "Sierra AGI interpreter for the MEGA65 that runs Sierra adventure games from separately supplied game data. The current repository reports it can play King’s Quest I and Space Quest I through completion.",
     "Category": "Software & Games",
     "Brands": "Commodore",
@@ -1036,7 +1036,7 @@
   },
   {
     "Name": "Bryce Wilson",
-    "URL": "https://github.com/gummyworm/monster",
+    "URL": "https://github.com/sp9k/monster",
     "Description": "Monster is a 40-column editor, macro-assembler and debugger for the Commodore VIC-20. The project includes documentation and requires a VIC-20 with an Ultimem memory expansion.",
     "Category": "Software & Games",
     "Brands": "Commodore",
@@ -1144,7 +1144,7 @@
   },
   {
     "Name": "C64Audio (X)",
-    "URL": "https://twitter.com/C64Audio",
+    "URL": "https://x.com/C64Audio",
     "Description": "Chris Abbott’s C64Audio project shares chiptune and game-music releases, remixes, Back in Time events and the 8-Bit Symphony.",
     "Category": "Podcasts & Audio, YouTube & Social Channels",
     "Brands": "Commodore",
@@ -1926,15 +1926,6 @@
     "ID": "dos-days-osborne-1"
   },
   {
-    "Name": "DOS Nostalgia (X)",
-    "URL": "https://twitter.com/dosnostalgia",
-    "Description": "DOS Nostalgia on X, sharing PC news, retro finds, and community posts about DOS-era computing.",
-    "Category": "Software & Games, YouTube & Social Channels",
-    "Brands": "PC",
-    "Language": "English",
-    "ID": "dos-nostalgia-x"
-  },
-  {
     "Name": "Double Sided Games",
     "URL": "https://doublesidedgames.com/",
     "Description": "Publisher and shop for digital and boxed games for classic computers, including the Commodore 64, VIC-20 and Amiga.",
@@ -1942,15 +1933,6 @@
     "Brands": "Amiga, Commodore",
     "Language": "English",
     "ID": "double-sided-games"
-  },
-  {
-    "Name": "Downpoly",
-    "URL": "https://downpoly.bandcamp.com",
-    "Description": "Music project using TRS-80 and Orchestra-90, blending retro computing and audio.",
-    "Category": "Hardware & Parts",
-    "Brands": "Tandy/Radio Shack",
-    "Language": "English",
-    "ID": "downpoly"
   },
   {
     "Name": "Dragon 32 Universe",
@@ -2098,7 +2080,7 @@
   },
   {
     "Name": "Everything C64 Discord Server",
-    "URL": "https://discord.gg/rH7BcFWBpW",
+    "URL": "https://discord.com/invite/rH7BcFWBpW",
     "Description": "Fast growing Discord Server for users of the world's best-selling home computer of all time, the Commodore 64! Support for Amiga and other Commodore systems also provided.",
     "Category": "Communities & Forums",
     "Brands": "Commodore",
@@ -3034,7 +3016,7 @@
   },
   {
     "Name": "LGR (X)",
-    "URL": "https://twitter.com/lazygamereviews",
+    "URL": "https://x.com/lazygamereviews",
     "Description": "X account associated with the LGR YouTube channel, sharing updates and links about retro computing, games and videos.",
     "Category": "YouTube & Social Channels",
     "Brands": "Various",
@@ -4717,7 +4699,7 @@
   },
   {
     "Name": "RetroComputing (Discord)",
-    "URL": "https://discord.gg/858192032795328522",
+    "URL": "https://discord.com/invite/858192032795328522",
     "Description": "Large Discord server for retro computing enthusiasts. Active discussions on hardware restoration, software preservation, emulation, and vintage tech history.",
     "Category": "Communities & Forums",
     "Brands": "Commodore, Amiga, Atari, PC, Apple",
@@ -4770,15 +4752,6 @@
     "ID": "retromaccast-youtube"
   },
   {
-    "Name": "Retromaniax",
-    "URL": "https://www.retromaniax.gr/",
-    "Description": "Ελληνική κοινότητα retro υπολογιστών και gaming με ενεργά φόρουμ για κλασικά συστήματα, παιχνίδια, emulation, hardware και τεχνολογία. English: Greek retro-computing and gaming community with active forums for classic systems, games, emulation, hardware, and technology.",
-    "Category": "Communities & Forums",
-    "Brands": "Various",
-    "Language": "Greek",
-    "ID": "retromaniax"
-  },
-  {
     "Name": "RETROMELS Archive - Sharp MZ Collection",
     "URL": "https://www.retromelsarchive.com/",
     "Description": "Curated collection of Sharp MZ-700, MZ-800, and MZ-80K resources, including ROM images, tape listings, and maintenance guides.",
@@ -4789,7 +4762,7 @@
   },
   {
     "Name": "Retronauts (X)",
-    "URL": "https://twitter.com/retronauts",
+    "URL": "https://x.com/retronauts",
     "Description": "Official X account for the classic gaming podcast Retronauts, sharing episode announcements and posts about retro-gaming history and retrospectives.",
     "Category": "News & Blogs, Podcasts & Audio, YouTube & Social Channels",
     "Brands": "Various",
@@ -4852,7 +4825,7 @@
   },
   {
     "Name": "RetroTINK (X)",
-    "URL": "https://twitter.com/retrotink2",
+    "URL": "https://x.com/retrotink2",
     "Description": "Official X community account linked from RetroTINK, maker of video processors, transcoders, cables and accessories for retro game consoles.",
     "Category": "YouTube & Social Channels",
     "Brands": "Various",
@@ -5095,7 +5068,7 @@
   },
   {
     "Name": "Scene World Magazine (X)",
-    "URL": "https://twitter.com/SceneWorld",
+    "URL": "https://x.com/SceneWorld",
     "Description": "Scene World Magazine on X, with Commodore news, retro finds, and community posts from the long-running scene magazine.",
     "Category": "News & Blogs, Repair & Services, YouTube & Social Channels",
     "Brands": "Commodore",
@@ -5725,7 +5698,7 @@
   },
   {
     "Name": "The Retro Collective (Discord)",
-    "URL": "https://discord.gg/the-retro-collective",
+    "URL": "https://discord.com/invite/the-retro-collective",
     "Description": "Discord community for general vintage computing discussion. Hardware restoration, gaming, emulation, and collecting across all retro platforms.",
     "Category": "Communities & Forums",
     "Brands": "Commodore, Amiga, Atari, PC, Apple",
