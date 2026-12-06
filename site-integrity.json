@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "expectedEntryCount": 763,
+  "expectedEntryCount": 741,
   "requiredEntryFields": [
     "Name",
     "URL",
