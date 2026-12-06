@@ -1,8 +1,8 @@
 # AteBit Tech — Retro & Vintage Computing Database
-> Hand-curated directory of 745 retro and vintage computing resources — repair services, hardware vendors, YouTube channels, community forums, and more. Amiga to ZX Spectrum and beyond.
+> Hand-curated directory of 744 retro and vintage computing resources — repair services, hardware vendors, YouTube channels, community forums, and more. Amiga to ZX Spectrum and beyond.
 
 ## Core Pages
-- [Home / Directory](https://www.atebit.tech/): searchable, filterable directory of all 745 entries
+- [Home / Directory](https://www.atebit.tech/): searchable, filterable directory of all 744 entries
 - [Price Guide](https://www.atebit.tech/store/): find active eBay listings and asking prices
 - [Classic Version](https://www.atebit.tech/classic/): plain HTML, works on vintage browsers
 - [About](https://www.atebit.tech/about.html): project background and contact
@@ -15,10 +15,10 @@
 - [Atari (79)](https://www.atebit.tech/classic/atari.html)
 - [Amiga (74)](https://www.atebit.tech/classic/amiga.html)
 - [PC (39)](https://www.atebit.tech/classic/pc.html)
-- [Sinclair/ZX (38)](https://www.atebit.tech/classic/sinclair-zx.html)
+- [Sinclair/ZX (37)](https://www.atebit.tech/classic/sinclair-zx.html)
 - [Tandy/Radio Shack (26)](https://www.atebit.tech/classic/tandy-radio-shack.html)
 - [Nintendo (18)](https://www.atebit.tech/classic/nintendo.html)
-- [Amstrad (15)](https://www.atebit.tech/classic/amstrad.html)
+- [Amstrad (14)](https://www.atebit.tech/classic/amstrad.html)
 - [Acorn/BBC (13)](https://www.atebit.tech/classic/acorn-bbc.html)
 - [All 43 brands](https://www.atebit.tech/classic/)
 

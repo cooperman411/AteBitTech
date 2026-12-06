@@ -1053,15 +1053,6 @@
     "ID": "byte-cellar"
   },
   {
-    "Name": "ByteDelight",
-    "URL": "https://www.bytedelight.com/",
-    "Description": "The ByteDelight site currently states that its webshop is closed for ordering. Its archived resources include ZX Spectrum and Amstrad peripheral manuals and build guides.",
-    "Category": "Documentation & Wikis",
-    "Brands": "Amstrad, Sinclair/ZX",
-    "Language": "English",
-    "ID": "bytedelight"
-  },
-  {
     "Name": "Byteshift",
     "URL": "https://byteshiftmusic.com",
     "Description": "Personal site combining music with retro-computing articles and hardware projects, including a TRS-80 Model I RS-232 interface recreation and a series about restoring TRS-80 Model I and III equipment.",
@@ -1315,7 +1306,7 @@
   },
   {
     "Name": "Chris’s Acorns",
-    "URL": "https://www.chrisacorns.computinghistory.org.uk/",
+    "URL": "https://chrisacorns.computinghistory.org.uk/",
     "Description": "Chris's Acorns, a personal archive of Acorn computers from the System 1 to the DeskLite, with scanned documents and photos.",
     "Category": "Documentation & Wikis",
     "Brands": "Acorn/BBC",
@@ -6022,7 +6013,7 @@
   },
   {
     "Name": "Tynemouth Software",
-    "URL": "https://www.tindie.com/stores/tynemouth/",
+    "URL": "https://tindie.com/stores/tynemouth/",
     "Description": "Tynemouth Software store offering Minstrel ZX80/ZX81-compatible kits, expansion products, and vintage-computer boards, with kit and prebuilt options.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Various",
