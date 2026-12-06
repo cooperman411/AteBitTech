@@ -7246,6 +7246,7 @@ select:focus, input:focus {
     const rows = database.filter(matchRow);
     if (normalized(query)) rows.sort((a,b) => searchScore(b) - searchScore(a));
     emptyEl.hidden = rows.length !== 0;
+    document.querySelector(".starter-paths").hidden = Boolean(query || catSel.value || brandSel.value || langSel.value);
     resultsEl.innerHTML = "";
     countEl.textContent = `${rows.length} result${rows.length===1?'':'s'}`;
     for(const r of rows){
@@ -7327,8 +7328,7 @@ select:focus, input:focus {
       const select = button.dataset.filter === "brand" ? brandSel : catSel;
       select.value = button.dataset.value;
       applyChange();
-      select.focus();
-      select.scrollIntoView({block:"center", behavior:"smooth"});
+      countEl.scrollIntoView({block:"start", behavior:"smooth"});
     });
   });
   // Restore a shareable view on first load.
