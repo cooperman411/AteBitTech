@@ -3888,15 +3888,6 @@
     "ID": "restoration-team"
   },
   {
-    "Name": "Paul Rak",
-    "URL": "https://pjrcomputing.com",
-    "Description": "Paul Rak Uncle Paulie's Retro Circus Sun / AT&T / misc vintage micros",
-    "Category": "Hardware & Parts",
-    "Brands": "Various",
-    "Language": "English",
-    "ID": "paul-rak"
-  },
-  {
     "Name": "PC-98の館",
     "URL": "https://www.youtube.com/results?search_query=PC-98+%E3%81%AE%E9%A4%A8",
     "Description": "PC-98のシステム、ソフトウェア、ゲームに関する日本語動画のYouTube検索ページ。YouTube search page for Japanese-language videos about PC-98 systems, software and games.",
@@ -3917,7 +3908,7 @@
   {
     "Name": "PCem (community)",
     "URL": "https://pcem-emulator.co.uk/",
-    "Description": "PCem emulator community links and resources for vintage PC emulation.",
+    "Description": "PCem, an emulator for 8086 to Pentium II PCs, with downloads, news, and forums for vintage PC emulation.",
     "Category": "Communities & Forums, Emulation & FPGA",
     "Brands": "PC",
     "Language": "English",
@@ -4115,7 +4106,7 @@
   {
     "Name": "Pravetz Computer Museum",
     "URL": "https://www.pravetz8.com/",
-    "Description": "Pravetz Apple II-compatible Bulgarian computers, parts",
+    "Description": "Музей на българските компютри, със снимки и информация за стари машини. Museum of Bulgarian computers, with photos and info on Pravetz and other vintage machines.",
     "Category": "Communities & Forums, Hardware & Parts, Museums & Exhibits",
     "Brands": "Apple",
     "Language": "English",
@@ -4241,7 +4232,7 @@
   {
     "Name": "r/apple2",
     "URL": "https://www.reddit.com/r/apple2/",
-    "Description": "Reddit community for Apple II discussion and resources.",
+    "Description": "Reddit community for Apple II fans, with discussion, help, and resources for Apple's classic home computer.",
     "Category": "Communities & Forums",
     "Brands": "Apple",
     "Language": "English",
@@ -4259,7 +4250,7 @@
   {
     "Name": "r/Atari8bit",
     "URL": "https://www.reddit.com/r/Atari8bit/",
-    "Description": "Reddit community for Atari 8-bit computers.",
+    "Description": "Reddit community for Atari 8-bit computers, with discussion, help, and projects for the 400, 800, and XL/XE line.",
     "Category": "Communities & Forums",
     "Brands": "Atari",
     "Language": "English",
@@ -4268,7 +4259,7 @@
   {
     "Name": "r/AtariST",
     "URL": "https://www.reddit.com/r/AtariST/",
-    "Description": "Reddit community for the Atari ST line of 16-bit personal computers.",
+    "Description": "Reddit community for the Atari ST line of 16-bit computers, with discussion, help, and projects for ST owners.",
     "Category": "Communities & Forums",
     "Brands": "Atari",
     "Language": "English",
@@ -4277,7 +4268,7 @@
   {
     "Name": "Ray Carlsen Electronics",
     "URL": "https://www.carlsenelectronics.net/",
-    "Description": "Hand-built safe PSUs and adapters for Commodore computers",
+    "Description": "Ray Carlsen's site for hand-built, safe power supplies and adapters for Commodore computers, built and tested by a repair tech.",
     "Category": "Hardware & Parts, Repair & Services, Vendors & Stores",
     "Brands": "Commodore",
     "Language": "English",
@@ -4304,7 +4295,7 @@
   {
     "Name": "r/c64",
     "URL": "https://www.reddit.com/r/c64/",
-    "Description": "Reddit community for Commodore 64 discussion, questions and projects.",
+    "Description": "Reddit community for Commodore 64 fans, with discussion, questions, and projects for the C64 and its hardware.",
     "Category": "Communities & Forums",
     "Brands": "Commodore",
     "Language": "English",
@@ -4322,7 +4313,7 @@
   {
     "Name": "r/ClassicPCGames",
     "URL": "https://www.reddit.com/r/ClassicPCGames/",
-    "Description": "Reddit community for fans of classic PC games.",
+    "Description": "Reddit community for fans of classic PC games, with discussion, recommendations, and finds from the DOS era onward.",
     "Category": "Communities & Forums",
     "Brands": "PC",
     "Language": "English",
@@ -4403,7 +4394,7 @@
   {
     "Name": "r/emulation",
     "URL": "https://www.reddit.com/r/emulation/",
-    "Description": "Reddit community for discussion of emulators and emulation software.",
+    "Description": "Reddit community for emulation discussion, covering emulators and emulation software for classic and modern systems.",
     "Category": "Communities & Forums",
     "Brands": "Various",
     "Language": "English",
@@ -4520,7 +4511,7 @@
   {
     "Name": "Retro Gaming (aggregator) (TikTok)",
     "URL": "https://www.tiktok.com/tag/retrogaming",
-    "Description": "Retro gaming clips and highlights on TikTok.",
+    "Description": "Retro gaming clips and highlights on TikTok, from classic console moments to arcade and handheld finds.",
     "Category": "YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -4529,7 +4520,7 @@
   {
     "Name": "Retro Hour Podcast",
     "URL": "https://theretrohour.com/",
-    "Description": "Weekly podcast on retro gaming and technology with industry guests",
+    "Description": "Weekly podcast on retro gaming and technology with industry guests, covering Amiga, C64, Spectrum, arcade, and more.",
     "Category": "Podcasts & Audio",
     "Brands": "Various",
     "Language": "English",
@@ -4646,7 +4637,7 @@
   {
     "Name": "RetroArch (Android/iOS)",
     "URL": "https://www.retroarch.com/",
-    "Description": "Multi-system emulator frontend with Libretro cores",
+    "Description": "RetroArch, a multi-system emulator frontend with 200-plus Libretro cores, running classic games on Android, iOS, and more.",
     "Category": "Emulation & FPGA",
     "Brands": "Various",
     "Language": "English",
@@ -4682,7 +4673,7 @@
   {
     "Name": "RetroBytes",
     "URL": "https://www.youtube.com/RetroBytesUK",
-    "Description": "Narrated deep dives on vintage PC, UNIX, and other platforms",
+    "Description": "RetroBytes on YouTube, with narrated deep dives on vintage PCs, UNIX, and mainframes, plus repairs and retro networking.",
     "Category": "YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -5004,15 +4995,6 @@
     "ID": "r-retropc"
   },
   {
-    "Name": "r/technews",
-    "URL": "https://www.reddit.com/r/technews/",
-    "Description": "Reddit community for hard-tech news and articles.",
-    "Category": "Communities & Forums",
-    "Brands": "Various",
-    "Language": "English",
-    "ID": "r-technews"
-  },
-  {
     "Name": "r/THEC64Community",
     "URL": "https://www.reddit.com/r/THEC64Community/",
     "Description": "Reddit community for support with THEC64 Mini, THEC64 Maxi, THEVIC20, and Project Carousel USB.",
@@ -5105,7 +5087,7 @@
   {
     "Name": "Scene World Magazine (X)",
     "URL": "https://twitter.com/SceneWorld",
-    "Description": "Commodore news, retro finds, and community on X/Twitter.",
+    "Description": "Scene World Magazine on X, with Commodore news, retro finds, and community posts from the long-running scene magazine.",
     "Category": "News & Blogs, Repair & Services, YouTube & Social Channels",
     "Brands": "Commodore",
     "Language": "English",
@@ -5148,15 +5130,6 @@
     "ID": "seasip-compaq-info"
   },
   {
-    "Name": "Sega Forever",
-    "URL": "https://forever.sega.com/",
-    "Description": "Free/paid retro Sega titles on mobile platforms",
-    "Category": "Hardware & Parts",
-    "Brands": "Sega",
-    "Language": "English",
-    "ID": "sega-forever"
-  },
-  {
     "Name": "Sega Lord X (YouTube)",
     "URL": "https://www.youtube.com/@SegaLordX/videos",
     "Description": "Sega-focused retro-gaming channel with reviews and retrospectives on Sega Saturn and Genesis, alongside other classic consoles.",
@@ -5191,15 +5164,6 @@
     "Brands": "Various",
     "Language": "English",
     "ID": "shadytel-midwest-and-friends"
-  },
-  {
-    "Name": "Shapeways – Mac 128/512k Parts",
-    "URL": "https://www.shapeways.com/marketplace?q=macintosh+128k",
-    "Description": "3D printed parts for vintage compact Macs",
-    "Category": "Hardware & Parts",
-    "Brands": "Apple",
-    "Language": "English",
-    "ID": "shapeways-mac-128-512k-parts"
   },
   {
     "Name": "Shareware Plus",
@@ -5321,7 +5285,7 @@
   {
     "Name": "Sinclair ZX World",
     "URL": "https://www.sinclairzxworld.com/",
-    "Description": "Modern Sinclair/Spectrum community forum",
+    "Description": "Sinclair ZX World, a forum for ZX80, ZX81, and Z88 users, with 56,000 posts on hardware, software, and emulators.",
     "Category": "Communities & Forums, Repair & Services",
     "Brands": "Sinclair/ZX",
     "Language": "English",
@@ -5528,7 +5492,7 @@
   {
     "Name": "Taki Udon (YouTube)",
     "URL": "https://www.youtube.com/@TakiUdon/videos",
-    "Description": "Retro handhelds. Hardware-focused.",
+    "Description": "Taki Udon's YouTube channel on retro handhelds and emulation hardware, taking the guesswork out of buying new tech.",
     "Category": "Emulation & FPGA, Hardware & Parts, YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -5780,7 +5744,7 @@
   {
     "Name": "The Retro Future (Instagram)",
     "URL": "https://www.instagram.com/theretrofutureofficial/",
-    "Description": "High-quality builds & restorations.",
+    "Description": "The Retro Future on Instagram, with high-quality retro console builds, mods, and restorations from Elliot Coll.",
     "Category": "Hardware & Parts, Repair & Services, YouTube & Social Channels",
     "Brands": "Nintendo",
     "Language": "English",
@@ -5852,7 +5816,7 @@
   {
     "Name": "TheGebs24",
     "URL": "https://www.youtube.com/TheGebs24",
-    "Description": "Retro collecting. PlayStation/Sega lean.",
+    "Description": "TheGebs24 on YouTube, with 80s and 90s nostalgia, retro games, VHS, comics, and toys, plus collecting and market trips.",
     "Category": "YouTube & Social Channels",
     "Brands": "Sega",
     "Language": "English",
@@ -5879,7 +5843,7 @@
   {
     "Name": "This Does Not Compute",
     "URL": "https://www.youtube.com/thisdoesnotcompute",
-    "Description": "Retro tech exploration, PC builds, Mac coverage",
+    "Description": "This Does Not Compute on YouTube, exploring vintage tech with retro PC builds, Mac coverage, repairs, and DIY projects.",
     "Category": "YouTube & Social Channels",
     "Brands": "Apple, PC",
     "Language": "English",
@@ -6221,7 +6185,7 @@
   {
     "Name": "VCFed Forums",
     "URL": "https://forum.vcfed.org/",
-    "Description": "General vintage computing, repairs, restores, events",
+    "Description": "Vintage Computer Federation forums, with discussion, repairs, and restores across Commodore, DEC, Tandy, Apple, and more.",
     "Category": "Communities & Forums, Repair & Services, Vendors & Stores",
     "Brands": "Various",
     "Language": "English",
@@ -6284,7 +6248,7 @@
   {
     "Name": "Vesalia Online Store",
     "URL": "https://www.vesalia.de/",
-    "Description": "Amiga and C64 parts, accelerators, accessories",
+    "Description": "Vesalia, a German shop for Amiga and C64 parts, accelerators, and accessories, now selling through its eBay store.",
     "Category": "Hardware & Parts, Repair & Services, Vendors & Stores",
     "Brands": "Amiga, Commodore",
     "Language": "English",
@@ -6302,7 +6266,7 @@
   {
     "Name": "VICE",
     "URL": "https://vice-emu.sourceforge.io/",
-    "Description": "Versatile Commodore Emulator (C64, C128, VIC20, PET, Plus/4)",
+    "Description": "VICE, the Versatile Commodore Emulator for C64, C128, VIC-20, PET, and Plus/4, free and open source, now at version 3.10.",
     "Category": "Emulation & FPGA",
     "Brands": "Commodore",
     "Language": "English",
@@ -6464,7 +6428,7 @@
   {
     "Name": "WinUAE",
     "URL": "https://www.winuae.net/",
-    "Description": "Amiga emulator for Windows",
+    "Description": "WinUAE, the Amiga emulator for Windows, with cycle-accurate chipset emulation for the A500, A1200, and CD32.",
     "Category": "Emulation & FPGA",
     "Brands": "Amiga",
     "Language": "English",
@@ -6527,7 +6491,7 @@
   {
     "Name": "Wulff Den",
     "URL": "https://www.youtube.com/WulffDen",
-    "Description": "Wulff Den covers retro Nintendo hardware, mods, repairs, and gaming.",
+    "Description": "Wulff Den on YouTube, covering retro Nintendo hardware, mods, and repairs, plus handhelds, gaming, and a weekly podcast.",
     "Category": "YouTube & Social Channels",
     "Brands": "Nintendo",
     "Language": "English",
@@ -6561,15 +6525,6 @@
     "ID": "yaktaur-blog-c64-mini-games"
   },
   {
-    "Name": "Ye Olde Retro Electronic Computer Store (YORE)",
-    "URL": "https://yorecomputers.com",
-    "Description": "Vendor offering retro hardware, peripherals, and computing parts.",
-    "Category": "Hardware & Parts, Vendors & Stores",
-    "Brands": "Various",
-    "Language": "English",
-    "ID": "ye-olde-retro-electronic-computer-store-yore"
-  },
-  {
     "Name": "Z80 Information",
     "URL": "http://www.z80.info/",
     "Description": "Z80 reference site with instruction-set tables, programming guides, hardware/software FAQs and technical documents.",
@@ -6598,8 +6553,8 @@
   },
   {
     "Name": "Zaxon (Retro-Computer Sales)",
-    "URL": "https://www.sellmyretro.com/store/zaxon",
-    "Description": "ZX Spectrum add-ons, DivMMC, Harlequin boards, Amstrad parts",
+    "URL": "https://www.zaxon.eu/",
+    "Description": "Zaxon, hand-built interfaces and storage for ZX Spectrum, Atari, Amstrad, Oric, and Dragon 32, made in Poland.",
     "Category": "Hardware & Parts, Repair & Services, Vendors & Stores",
     "Brands": "Amstrad, Sinclair/ZX",
     "Language": "English",
@@ -6671,7 +6626,7 @@
   {
     "Name": "ZX Spectrum Next Discord",
     "URL": "https://discord.com/invite/UXVHCxuAWg",
-    "Description": "Official server for the ZX Spectrum Next project",
+    "Description": "Official Discord server for the ZX Spectrum Next project, with help, development chat, and community for Next owners.",
     "Category": "Communities & Forums, Hardware & Parts",
     "Brands": "Sinclair/ZX",
     "Language": "English",
