@@ -2,7 +2,7 @@
   {
     "Name": "1000BiT",
     "URL": "https://www.1000bit.it/",
-    "Description": "Uno dei più grandi archivi di computer vintage sul web: database di 2.795 computer, 13.129 brochure e 1.581 manuali, oltre a riviste, articoli, pubblicità, video, documentazione e strumenti per gestire collezioni. One of the largest vintage-computer archives online, with 2,795 computers, 13,129 brochures and 1,581 manuals, plus magazines, articles, advertisements, videos, documentation and collection tools.",
+    "Description": "Vintage-computer archive with computer, brochure, and manual databases, plus tools to track your collection. Archivio di computer vintage con database, brochure, manuali e strumenti per collezionisti.",
     "Category": "Documentation & Wikis, Preservation & Archives, Communities & Forums",
     "Brands": "Various, Commodore, Apple, Sinclair/ZX, Atari, Amiga",
     "Language": "Italian, English, Japanese",
@@ -11,7 +11,7 @@
   {
     "Name": "6502 Workshop",
     "URL": "https://www.6502workshop.com/",
-    "Description": "Developers of the Apple II role-playing game Nox Archaist, available in digital and boxed editions, and its sequel Nox Archaist II: Dragonsmere, in development.",
+    "Description": "Makers of Nox Archaist, a new RPG for the Apple II, sold as a digital download and a collector's boxed set.",
     "Category": "Software & Games, Vendors & Stores",
     "Brands": "Apple",
     "Language": "English",
@@ -20,7 +20,7 @@
   {
     "Name": "68kMLA",
     "URL": "https://68kmla.org/",
-    "Description": "Community forum for classic Macintosh collectors, hardware discussion, restoration and troubleshooting.",
+    "Description": "Community forum for classic Macintosh collectors, with hardware talk, restoration help, troubleshooting, and a trading post.",
     "Category": "Communities & Forums",
     "Brands": "Apple",
     "Language": "English",
@@ -29,7 +29,7 @@
   {
     "Name": "68k.news",
     "URL": "http://68k.news/",
-    "Description": "A simplified, text-only news aggregator. It provides a feed of Google News in a format compatible with vintage computers and old web browsers.",
+    "Description": "Text-only news feed that repackages Google News for vintage computers and old web browsers.",
     "Category": "News & Blogs, Web Tools & Browsers",
     "Brands": "Various",
     "Language": "English",
@@ -38,7 +38,7 @@
   {
     "Name": "8 Bit Stuff",
     "URL": "https://www.8bitstuff.com/",
-    "Description": "Shop for custom-made and original accessories for vintage computers, including handheld devices, adapters, peripherals and 3D-printed gadgets. Products include an Apple II emulation handheld and replacement power supplies for Amiga and Macintosh systems.",
+    "Description": "Shop for custom-made vintage-computer accessories, from Apple II handhelds and Amiga power supplies to USB-C adapters and 3D-printed gadgets.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Various",
     "Language": "English",
@@ -47,7 +47,7 @@
   {
     "Name": "8/16/32bit (YouTube)",
     "URL": "https://www.youtube.com/@81632bit",
-    "Description": "YouTube channel featuring retro-game videos, mostly covering the 8-bit, 16-bit and 32-bit eras.",
+    "Description": "YouTube channel with retro-game videos covering the 8-bit, 16-bit, and 32-bit eras, from Sega and Nintendo to Atari and Commodore.",
     "Category": "YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -56,7 +56,7 @@
   {
     "Name": "86Box",
     "URL": "https://86box.net/",
-    "Description": "Low-level x86 emulator for running operating systems and software designed for IBM PC systems and compatibles. It models machines from the original 1981 IBM PC through Pentium-era systems and supports a range of peripherals.",
+    "Description": "Low-level x86 emulator that runs old operating systems and software for IBM PCs, from the 1981 original through Pentium-era machines.",
     "Category": "Emulation & FPGA",
     "Brands": "PC",
     "Language": "English",
@@ -65,7 +65,7 @@
   {
     "Name": "8-Bit Classics",
     "URL": "https://www.8bitclassics.com/",
-    "Description": "Cables, power supplies, adapters for Commodore, Atari, others",
+    "Description": "Retro-computing shop selling cables, power supplies, and adapters for Commodore, Atari, and more, in business since 1999.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Atari, Commodore, Various",
     "Language": "English",
@@ -74,7 +74,7 @@
   {
     "Name": "8-Bit Show And Tell",
     "URL": "https://www.youtube.com/8BitShowAndTell",
-    "Description": "Robin’s YouTube channel explores vintage computers and video games through in-depth videos on programming, history and development, with coverage of the Commodore 64, ZX Spectrum Next and TRS-80.",
+    "Description": "Robin's YouTube channel goes deep on vintage computers and games, covering programming, history, and development on the C64, Spectrum Next, and TRS-80.",
     "Category": "YouTube & Social Channels",
     "Brands": "Commodore, Sinclair/ZX, Tandy/Radio Shack",
     "Language": "English",
@@ -83,7 +83,7 @@
   {
     "Name": "8bitdevices",
     "URL": "https://8bitdevices.com",
-    "Description": "Store catalog of modern add-on devices for Apple II, Amiga, Atari and Commodore 64 systems, including video cards, mouse adapters, an Atari cartridge and SD-based storage. Checkout is opening soon; the site directs buyers to email for orders.",
+    "Description": "Shop for modern add-on hardware for Apple II, Amiga, Atari, and Commodore 64, from video cards and mouse adapters to SD storage. Order by email for now.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Apple, Amiga, Atari, Commodore",
     "Language": "English",
@@ -92,7 +92,7 @@
   {
     "Name": "8bithe.art",
     "URL": "https://8bithe.art",
-    "Description": "Personal retro-computing blog documenting vintage computers, projects and festival visits. Posts include a Commodore 128 collection, an Apple II file-server project and event reports.",
+    "Description": "Personal retro-computing blog about vintage computers, projects, and festival visits, from a Commodore 128 collection to an Apple II file server.",
     "Category": "News & Blogs",
     "Brands": "Commodore, Apple",
     "Language": "English",
@@ -101,7 +101,7 @@
   {
     "Name": "8bity.cz",
     "URL": "https://8bity.cz/",
-    "Description": "Český retrocomputingový blog o historických počítačích s články o replikách, moderních projektech, technických úpravách a setkáních. Pokrývá mimo jiné systémy SAPI, Sharp, Sinclair, Commodore, MSX a PC. English: A Czech retrocomputing blog about historic computers, with articles on replicas, modern projects, technical modifications and meetups. Topics include SAPI, Sharp, Sinclair, Commodore, MSX and PC systems.",
+    "Description": "Český blog o historických počítačích, replikách, moderních projektech a setkáních. A Czech retrocomputing blog about historic computers, replicas, modern projects, and meetups.",
     "Category": "Documentation & Wikis, News & Blogs",
     "Brands": "Various",
     "Language": "Czech",
@@ -110,7 +110,7 @@
   {
     "Name": "9800 Guide",
     "URL": "https://9800guide.uwu.ai/",
-    "Description": "English-language introductory guide to NEC PC-9800 computers, covering common misconceptions, choosing a system, MS-DOS basics and additional resources for readers new to the platform.",
+    "Description": "English-language guide to NEC PC-9800 computers for newcomers, clearing up common misconceptions and helping you pick a system, with MS-DOS basics and more.",
     "Category": "Documentation & Wikis",
     "Brands": "PC-98",
     "Language": "English",
@@ -119,7 +119,7 @@
   {
     "Name": "99er.net",
     "URL": "https://99er.net/",
-    "Description": "Texas Instruments TI-99/4A resource site with software downloads, documentation, and community projects.",
+    "Description": "Long-running TI-99/4A resource, online since 1996, with software downloads, documentation, and community projects for TI's classic home computer.",
     "Category": "Software & Games",
     "Brands": "TI",
     "Language": "English",
@@ -128,7 +128,7 @@
   {
     "Name": "A1K.org",
     "URL": "https://www.a1k.org/",
-    "Description": "Deutschsprachige Amiga- und Phoenix-Community mit Diskussionen über Hardware, Entwicklung und Betriebssysteme. Die Website bietet außerdem Links zu Softwarearchiven, Projekten und einem Fanshop. German-language Amiga and Phoenix community discussing hardware, development and operating systems. The site links to software archives, projects and a fan shop.",
+    "Description": "Deutschsprachige Amiga-Community mit Links zu Software, Projekten und Fanshop. German-language Amiga community hub linking to software archives, projects, and a fan shop.",
     "Category": "Communities & Forums",
     "Brands": "Amiga",
     "Language": "German",
@@ -137,7 +137,7 @@
   {
     "Name": "A2 Retro Systems",
     "URL": "https://a2retrosystems.com/",
-    "Description": "Apple II networking and expansion hardware shop featuring Uthernet cards, manuals, application downloads and setup guidance for developers and enthusiasts.",
+    "Description": "Apple II networking and expansion hardware shop, home of the Uthernet cards, with manuals, downloads, and setup guides for developers and enthusiasts.",
     "Category": "Hardware & Parts, Internet & Networking, Vendors & Stores",
     "Brands": "Apple",
     "Language": "English",
@@ -146,7 +146,7 @@
   {
     "Name": "a2heaven",
     "URL": "https://a2heaven.com",
-    "Description": "Modern storage and expansion cards for Apple II",
+    "Description": "Apple II Heaven, a shop for modern storage and expansion cards for the Apple II.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Apple",
     "Language": "English",
@@ -155,7 +155,7 @@
   {
     "Name": "Abyss-Online.de",
     "URL": "https://www.abyss-online.de/",
-    "Description": "Legacy demo-group site for Abyss Online Services, with productions for AmigaOS, MS-DOS and Windows and downloadable files. The homepage highlights Revision demo releases and Cruisin 5 add-ons; the site pages are dated 2008.",
+    "Description": "Demo-Gruppe Abyss Online Services mit Produktionen für AmigaOS, MS-DOS und Windows. Legacy demo-group site for Abyss Online Services, with productions for AmigaOS, MS-DOS, and Windows.",
     "Category": "Software & Games",
     "Brands": "Amiga, PC",
     "Language": "German",
@@ -164,7 +164,7 @@
   {
     "Name": "Acorn Electron World",
     "URL": "https://acornelectron.co.uk/",
-    "Description": "Acorn Electron resource site with a searchable library of games and programs, FAQs and collecting guides. It preserves software listings and instructions for classic Electron titles.",
+    "Description": "The dedicated Acorn Electron archive, with a searchable library of games and programs, FAQs, collecting guides, and a DVD packed with disc images.",
     "Category": "Documentation & Wikis, Software & Games",
     "Brands": "Acorn/BBC",
     "Language": "English",
@@ -173,7 +173,7 @@
   {
     "Name": "Action Retro",
     "URL": "https://www.youtube.com/ActionRetro",
-    "Description": "Action Retro’s YouTube channel explores computers and operating systems, including vintage Macs, PowerPC Linux, BeOS and Haiku, alongside classic PC builds and vintage-tech projects.",
+    "Description": "YouTube channel exploring computers and operating systems, from vintage Macs and PowerPC Linux to BeOS, Haiku, and classic PC builds.",
     "Category": "YouTube & Social Channels",
     "Brands": "Apple, PC",
     "Language": "English",
@@ -722,7 +722,7 @@
   {
     "Name": "AtariArchives.org",
     "URL": "https://www.atariarchives.org/",
-    "Description": "Atari books, manuals, source code",
+    "Description": "Archive of Atari books, manuals, and source code, preserving classic Atari documentation for readers and researchers.",
     "Category": "Documentation & Wikis, Preservation & Archives, Software & Games",
     "Brands": "Atari",
     "Language": "English",
@@ -790,15 +790,6 @@
     "Brands": "Atari",
     "Language": "English",
     "ID": "b-and-c-computervisions"
-  },
-  {
-    "Name": "Bea Thurman",
-    "URL": "https://superphonerecordings.com",
-    "Description": "Bea Thurman Return of the Sampling Apple The Greengate DS:3 sampling keyboard for the Apple II returns to VCF midwest for round 2!",
-    "Category": "Hardware & Parts",
-    "Brands": "Apple, Atari",
-    "Language": "English",
-    "ID": "bea-thurman"
   },
   {
     "Name": "BeBox FAQ and Documentation",
@@ -1136,7 +1127,7 @@
   {
     "Name": "C64 Wiki (EN)",
     "URL": "https://www.c64-wiki.com/",
-    "Description": "English Commodore 64 encyclopedia",
+    "Description": "Community-built English encyclopedia for the Commodore 64, with 1,863 articles on hardware, software, programming, and games.",
     "Category": "Documentation & Wikis",
     "Brands": "Commodore",
     "Language": "English",
@@ -1586,7 +1577,7 @@
   {
     "Name": "CommodoreZ",
     "URL": "https://www.commodorez.com/",
-    "Description": "Home of the Cactus homebrew computer, with Commodore and VIC-20 collections, project information, retro-computing links and vintage-computing event listings.",
+    "Description": "CommodoreZ, home of the Cactus homebrew computer, a site perpetually under construction in the spirit of the early web.",
     "Category": "Events & Shows, Documentation & Wikis",
     "Brands": "Commodore",
     "Language": "English",
@@ -1780,15 +1771,6 @@
     "Brands": "Amiga, Commodore, PC",
     "Language": "English",
     "ID": "dan-wood-leftfield-and-vintage-tech-youtube"
-  },
-  {
-    "Name": "Danielle (thegirlg33k)",
-    "URL": "https://thegirlg33k.com",
-    "Description": "Danielle (thegirlg33k) Japanese Systems from the 80s and 90s Come check out the software libraries of different Japanese computers from the early 80s through...",
-    "Category": "Hardware & Parts, Software & Games",
-    "Brands": "Atari, Nintendo",
-    "Language": "English",
-    "ID": "danielle-thegirlg33k"
   },
   {
     "Name": "Dave Runkle",
@@ -3188,7 +3170,7 @@
   {
     "Name": "Mac84",
     "URL": "https://www.mac84.net",
-    "Description": "Mac84 Mac84 Shenanigans Exciting Macintosh systems and historical artifacts and more!",
+    "Description": "Mac84's home for old Macintosh systems and historical artifacts, with updates on YouTube, Mastodon, and Instagram.",
     "Category": "Hardware & Parts",
     "Brands": "Apple, Atari",
     "Language": "English",
@@ -3357,15 +3339,6 @@
     "ID": "matthew-jones-mcjonestech"
   },
   {
-    "Name": "Matthew Schreiner Jr",
-    "URL": "https://matthewschreiner.com",
-    "Description": "Matthew Schreiner Jr The Atari Guy YouTube channel",
-    "Category": "YouTube & Social Channels",
-    "Brands": "Atari",
-    "Language": "English",
-    "ID": "matthew-schreiner-jr"
-  },
-  {
     "Name": "MDCon",
     "URL": "https://mdcon.live",
     "Description": "Community dedicated to preserving and promoting MiniDisc technology.",
@@ -3400,15 +3373,6 @@
     "Brands": "Various",
     "Language": "English",
     "ID": "metaljesusrocks-youtube"
-  },
-  {
-    "Name": "Michael Katz",
-    "URL": "https://drones.katzphoto.net",
-    "Description": "Michael Katz Minicomputers, HP Calculators from the 70's & 80's and misc. electrnonic stuff for sale. I will be demonstrating a PDP-8 minicomputer, a teletyp...",
-    "Category": "Hardware & Parts",
-    "Brands": "Acorn/BBC, Atari",
-    "Language": "English",
-    "ID": "michael-katz"
   },
   {
     "Name": "Michael MJD (YouTube)",
@@ -4313,7 +4277,7 @@
   {
     "Name": "r12freon",
     "URL": "https://r-12.net",
-    "Description": "r12freon NeXTstation Color, 8-Bits + Stuff for Sale NeXT slab running the Doom level editor used by Id, a Commodore 64 and Apple IIe with plenty of disks, pl...",
+    "Description": "Personal page of r12freon, currently being rebuilt, with contact details while the new version is in progress.",
     "Category": "Hardware & Parts, Repair & Services",
     "Brands": "Apple, Atari, Commodore",
     "Language": "English",
@@ -6865,5 +6829,23 @@
     "Brands": "Sinclair/ZX",
     "Language": "Spanish, English",
     "ID": "zx-uno"
+  },
+  {
+    "Name": "Workbench Magazine",
+    "URL": "https://archive.org/details/workbenchmagazine",
+    "Description": "Workbench, the newsletter of the Amiga Users Group of Australia, with 118 issues from 1986 to 2008 on the Commodore Amiga.",
+    "Category": "Documentation & Wikis, Preservation & Archives",
+    "Brands": "Amiga",
+    "Language": "English",
+    "ID": "workbench-magazine"
+  },
+  {
+    "Name": "partlyobsolete.com",
+    "URL": "https://partlyobsolete.com/index.html",
+    "Description": "Personal site with photos, game mods, and notes on obsolete software and computing history.",
+    "Category": "News & Blogs",
+    "Brands": "Various",
+    "Language": "English",
+    "ID": "partlyobsolete-com"
   }
 ]
