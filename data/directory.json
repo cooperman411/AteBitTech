@@ -918,6 +918,15 @@
     "ID": "bitmap-soft"
   },
   {
+    "Name": "Bitsavers - DEC PDP-11 Handbooks",
+    "URL": "https://bitsavers.trailing-edge.com/pdf/dec/pdp11/handbooks/",
+    "Description": "Index of scanned DEC PDP-11 handbooks, 1972 to 1987, covering processors, architecture, software, peripherals and buses, as downloadable PDFs from the Bitsavers mirror.",
+    "Category": "Documentation & Wikis, Preservation & Archives",
+    "Brands": "DEC",
+    "Language": "English",
+    "ID": "bitsavers-dec-pdp-11-handbooks"
+  },
+  {
     "Name": "bitsavers.org",
     "URL": "https://www.bitsavers.org/",
     "Description": "Large archive of vintage computer manuals, schematics, and technical documentation. Search by manufacturer, model, or document type, then browse the matching archive folder.",
@@ -1627,6 +1636,15 @@
     "Brands": "RC2014",
     "Language": "English",
     "ID": "computing-history-rc2014"
+  },
+  {
+    "Name": "Computing History - Sam Coupe",
+    "URL": "https://www.computinghistory.org.uk/det/503/Sam-Coupe/",
+    "Description": "Museum exhibit page for the SAM Coupé, the 1989 MGT home computer, with its history, specifications, photographs and related magazines from the museum library.",
+    "Category": "Museums & Exhibits",
+    "Brands": "Sam Coupé",
+    "Language": "English",
+    "ID": "computing-history-sam-coupe"
   },
   {
     "Name": "Computing History - Sony",
@@ -3681,6 +3699,15 @@
     "ID": "obsolete-computer-museum"
   },
   {
+    "Name": "Obsolete Computer Museum - Compaq",
+    "URL": "http://www.obsoletecomputermuseum.org/compaq/",
+    "Description": "Single-exhibit page on the first Compaq Portable luggable, an XT clone with an amber screen, with donor notes and the story of Compaq's start and the IBM BIOS dispute.",
+    "Category": "Museums & Exhibits",
+    "Brands": "Compaq",
+    "Language": "English",
+    "ID": "obsolete-computer-museum-compaq"
+  },
+  {
     "Name": "Odd Tinkering",
     "URL": "https://www.youtube.com/OddTinkering",
     "Description": "Restoration videos for older consumer electronics and game consoles, including a PlayStation 2 Slim restoration.",
@@ -4590,6 +4617,15 @@
     "ID": "retro-repair-roundup-youtube"
   },
   {
+    "Name": "Retro Repairs and Refurbs - Sony",
+    "URL": "https://retrorepairsandrefurbs.com/sony/",
+    "Description": "Sony collection page listing the systems, peripherals and accessories in one engineer's collection, with specifications and release details for each item.",
+    "Category": "Hardware & Parts",
+    "Brands": "Sony",
+    "Language": "English",
+    "ID": "retro-repairs-and-refurbs-sony"
+  },
+  {
     "Name": "Retro Rewind",
     "URL": "https://retrorewind.ca/",
     "Description": "Online parts shop for Commodore 64/128/16 and VIC-20, Amiga, and Tandy Color Computer systems, with capacitors, diagnostic products, hardware, and accessories.",
@@ -4968,6 +5004,15 @@
     "ID": "r-retropc"
   },
   {
+    "Name": "r/samcoupe",
+    "URL": "https://www.reddit.com/r/samcoupe/",
+    "Description": "SAM Coupé subreddit for news, questions, show-and-tell and help with the machine, its software, hardware and emulators, from owners and collectors.",
+    "Category": "Communities & Forums",
+    "Brands": "Sam Coupé",
+    "Language": "English",
+    "ID": "r-samcoupe"
+  },
+  {
     "Name": "r/THEC64Community",
     "URL": "https://www.reddit.com/r/THEC64Community/",
     "Description": "Reddit community for support with THEC64 Mini, THEC64 Maxi, THEVIC20, and Project Carousel USB.",
@@ -5038,6 +5083,15 @@
     "Brands": "Various",
     "Language": "English",
     "ID": "rwap-software"
+  },
+  {
+    "Name": "SAM Coupé Pro-DOS Resource Pages",
+    "URL": "https://samcoupe-pro-dos.co.uk/",
+    "Description": "Pro-DOS resource pages for the SAM Coupé, with manuals and downloads for the CP/M 2.2 system, including the Pro-DOS v2.0 release notes.",
+    "Category": "Documentation & Wikis, Operating Systems",
+    "Brands": "Sam Coupé",
+    "Language": "English",
+    "ID": "sam-coupe-pro-dos"
   },
   {
     "Name": "Sam Coupé Users Club",
@@ -5236,6 +5290,24 @@
     "Brands": "Various",
     "Language": "English",
     "ID": "silverwand-software-collection"
+  },
+  {
+    "Name": "SimCoupe GitHub",
+    "URL": "https://github.com/simonowen/simcoupe",
+    "Description": "Source code and development builds for the SimCoupe SAM Coupé emulator, with releases, issue tracking and the project changelog and history.",
+    "Category": "Emulation & FPGA",
+    "Brands": "Sam Coupé",
+    "Language": "English",
+    "ID": "simcoupe-github"
+  },
+  {
+    "Name": "SimCoupe (Simon Owen)",
+    "URL": "https://simonowen.com/simcoupe/",
+    "Description": "SAM Coupé emulator for Windows, macOS and Linux, with downloads for the current release, older builds and ports, and a screenshot gallery.",
+    "Category": "Emulation & FPGA",
+    "Brands": "Sam Coupé",
+    "Language": "English",
+    "ID": "simcoupe"
   },
   {
     "Name": "Simon Owen",
