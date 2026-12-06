@@ -522,15 +522,6 @@
     "ID": "antstream-arcade"
   },
   {
-    "Name": "Apple II Enthusiasts (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/appleIIenthusiasts",
-    "Description": "Active Apple community for discussion, trading, help, and sharing.",
-    "Category": "YouTube & Social Channels",
-    "Brands": "Apple",
-    "Language": "English",
-    "ID": "apple-ii-enthusiasts-facebook-group"
-  },
-  {
     "Name": "Applefritter",
     "URL": "https://www.applefritter.com/",
     "Description": "Community site with forums, member posts and chat about Apple II and other vintage computers. Recent posts include hardware projects and games, with user-submitted discussions across system categories.",
@@ -695,7 +686,7 @@
   {
     "Name": "AtariAge (Community) (Facebook)",
     "URL": "https://www.facebook.com/atariage",
-    "Description": "Active Atari community for discussion, trading, help, and sharing.",
+    "Description": "Facebook page for AtariAge, the Atari community, with news, discussion, trading, and help for Atari fans.",
     "Category": "Communities & Forums, YouTube & Social Channels",
     "Brands": "Atari",
     "Language": "English",
@@ -1478,7 +1469,7 @@
   {
     "Name": "Commodore 64/128 (Community) (Facebook Group)",
     "URL": "https://www.facebook.com/groups/Commodore64",
-    "Description": "Active Commodore community for discussion, trading, help, and sharing.",
+    "Description": "Facebook group for Commodore 64 and 128 owners to discuss and share help on Commodore's classic home computers.",
     "Category": "Communities & Forums, Repair & Services, YouTube & Social Channels",
     "Brands": "Commodore",
     "Language": "English",
@@ -2099,7 +2090,7 @@
   {
     "Name": "Eric’s Edge",
     "URL": "https://quackofdawn.com",
-    "Description": "Eric’s Edge Adventure! The Quack of Dawn \"You should know better than to pick up a duck in a dungeon\" Welcome to Adventure! The Quack of Dawn Adventure! The ...",
+    "Description": "Eric's Edge Games, an indie studio making a point-and-click murder mystery set aboard a luxury train in 1899.",
     "Category": "Hardware & Parts",
     "Brands": "Atari",
     "Language": "English",
@@ -2160,15 +2151,6 @@
     "ID": "randy-kindig-floppy-days-and-antic-podcasts"
   },
   {
-    "Name": "Forgotten Machines",
-    "URL": "http://forgottenmachines.com",
-    "Description": "Forgotten Machines Rare Vintage Computer Systems Everyone Else Forgot The rare, the obscure, the unknown, all about computers that truly are...Forgotten Mach...",
-    "Category": "Vendors & Stores",
-    "Brands": "Apple, Atari, Nintendo",
-    "Language": "English",
-    "ID": "forgotten-machines"
-  },
-  {
     "Name": "FOR(RETRO){LOOP}",
     "URL": "https://www.forretroloop.com/",
     "Description": "An in-progress database project documenting vintage computers and game consoles with technical specifications and historical notes. Its team also rescues and restores donated machines.",
@@ -2203,15 +2185,6 @@
     "Brands": "Various",
     "Language": "English",
     "ID": "frank-palazzolo-and-evan-allen"
-  },
-  {
-    "Name": "Frank's CoCo Parts (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/232971221156828/",
-    "Description": "Active Tandy/Radio Shack community for discussion, trading, help, and sharing.",
-    "Category": "Communities & Forums, Hardware & Parts, YouTube & Social Channels",
-    "Brands": "Tandy/Radio Shack",
-    "Language": "English",
-    "ID": "franks-coco-parts-facebook-group"
   },
   {
     "Name": "FreeGeek Chicago",
@@ -2374,15 +2347,6 @@
     "Brands": "MSX",
     "Language": "English",
     "ID": "generation-msx"
-  },
-  {
-    "Name": "Genericable",
-    "URL": "https://genericable.com",
-    "Description": "Genericable Genericable Genericable is back, showing you behind the screens from your local cable TV company. You'll see how The Weather Channel showed your ...",
-    "Category": "Hardware & Parts, YouTube & Social Channels",
-    "Brands": "Atari",
-    "Language": "English",
-    "ID": "genericable"
   },
   {
     "Name": "GEOS — Lyon Labs",
@@ -2617,15 +2581,6 @@
     "Brands": "IBM",
     "Language": "English",
     "ID": "ibm-1401-computer-history"
-  },
-  {
-    "Name": "IBM PC Retro (XT/AT/386/486) (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/retroibmpc",
-    "Description": "Active PC community for discussion, trading, help, and sharing.",
-    "Category": "Repair & Services, YouTube & Social Channels",
-    "Brands": "PC",
-    "Language": "English",
-    "ID": "ibm-pc-retro-xt-at-386-486-facebook-group"
   },
   {
     "Name": "iFixRetro",
@@ -3404,7 +3359,7 @@
   {
     "Name": "Midwest Classic Videogame Museum (Facebook)",
     "URL": "https://www.facebook.com/profile.php?id=61550529724304&mibextid=zbwkwl",
-    "Description": "Active Atari & Tandy/Radio Shack community for discussion, trading, help, and sharing.",
+    "Description": "Facebook page for the Midwest Classic Videogame Museum, with Atari and Tandy/Radio Shack exhibits, events, and community.",
     "Category": "Hardware & Parts, Museums & Exhibits, Vendors & Stores, YouTube & Social Channels",
     "Brands": "Atari, Tandy/Radio Shack",
     "Language": "English",
@@ -3458,7 +3413,7 @@
   {
     "Name": "MiSTer FPGA (Community) (Facebook Group)",
     "URL": "https://www.facebook.com/groups/misterfpga",
-    "Description": "Active Various community for discussion, trading, help, and sharing.",
+    "Description": "Facebook group for MiSTer FPGA fans in Thailand, sharing help and discussion on the FPGA-based retro gaming platform.",
     "Category": "Communities & Forums, Emulation & FPGA, YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -3580,15 +3535,6 @@
     "Brands": "MSX",
     "Language": "Portuguese",
     "ID": "msx-brasil-facebook-group"
-  },
-  {
-    "Name": "MSX Resource Center (Community) (Facebook)",
-    "URL": "https://www.facebook.com/msxresourcecenter",
-    "Description": "Active MSX community for discussion, trading, help, and sharing.",
-    "Category": "Communities & Forums, YouTube & Social Channels",
-    "Brands": "MSX",
-    "Language": "English",
-    "ID": "msx-resource-center-community-facebook"
   },
   {
     "Name": "MSX.org Forums",
@@ -4671,15 +4617,6 @@
     "ID": "retro-pc-parts"
   },
   {
-    "Name": "Retro Pie Facebook Group (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/retropie/",
-    "Description": "Active Raspberry Pi community for discussion, trading, help, and sharing.",
-    "Category": "Communities & Forums, Emulation & FPGA, YouTube & Social Channels",
-    "Brands": "Raspberry Pi",
-    "Language": "English",
-    "ID": "retro-pie-facebook-group-facebook-group"
-  },
-  {
     "Name": "Retro Recipes Shorts (YouTube)",
     "URL": "https://www.youtube.com/@RetroRecipes/shorts",
     "Description": "Short videos from Peri Fractic's Retro Recipes about vintage technology and television, with a focus on Commodore.",
@@ -5222,7 +5159,7 @@
   {
     "Name": "SE Michigan Vintage Computer Club (Facebook)",
     "URL": "https://www.facebook.com/semichiganvcc",
-    "Description": "Active Atari community for discussion, trading, help, and sharing.",
+    "Description": "Facebook page for the Southeast Michigan Vintage Computer Club, a local club for vintage computer fans to meet, discuss, and trade.",
     "Category": "Hardware & Parts, YouTube & Social Channels",
     "Brands": "Atari",
     "Language": "English",
@@ -5400,15 +5337,6 @@
     "ID": "simon-owen"
   },
   {
-    "Name": "Sinclair QL, ZX81, ZX Spectrum Facebook Group (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/2388272538",
-    "Description": "Active Sinclair/ZX community for discussion, trading, help, and sharing.",
-    "Category": "Communities & Forums, YouTube & Social Channels",
-    "Brands": "Sinclair/ZX",
-    "Language": "English",
-    "ID": "sinclair-ql-zx81-zx-spectrum-facebook-group-facebook-group"
-  },
-  {
     "Name": "Sinclair ZX Spectrum Next Team",
     "URL": "https://www.specnext.com/",
     "Description": "Official project site for the Spectrum Next, with FPGA computer designs, hardware and software information, downloads, documentation, community forums, and a shop.",
@@ -5479,15 +5407,6 @@
     "Brands": "Sinclair/ZX",
     "Language": "Polish",
     "ID": "speccy-pl"
-  },
-  {
-    "Name": "SpecFive",
-    "URL": "https://www.specfive.com",
-    "Description": "SpecFive Off-grid Mesh Radios Spec5 products are rugged, off-grid communication devices that use LoRa mesh networking to enable decentralized, secure messagi...",
-    "Category": "Hardware & Parts, Vendors & Stores",
-    "Brands": "Atari",
-    "Language": "English",
-    "ID": "specfive"
   },
   {
     "Name": "Spectrum Computing",
@@ -5823,15 +5742,6 @@
     "ID": "the-intellivisionaries-podcast"
   },
   {
-    "Name": "The Irish Retro Gaming Community (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/irishretrogaming/",
-    "Description": "Active Various community for discussion, trading, help, and sharing.",
-    "Category": "Communities & Forums, YouTube & Social Channels",
-    "Brands": "Various",
-    "Language": "English",
-    "ID": "the-irish-retro-gaming-community-facebook-group"
-  },
-  {
     "Name": "The NABU Network",
     "URL": "https://www.nabunetwork.com/",
     "Description": "Main community hub for preserving NABU PCs, the Internet Adapter, and homebrew software ecosystem.",
@@ -5852,7 +5762,7 @@
   {
     "Name": "The Osborne Computer Group (Facebook Group)",
     "URL": "https://www.facebook.com/groups/690000664701397",
-    "Description": "Active Various community for discussion, trading, help, and sharing.",
+    "Description": "Facebook group for Osborne computer fans to discuss, trade, and share help on the Osborne 1 and other Osborne portables.",
     "Category": "Hardware & Parts, YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -6095,7 +6005,7 @@
   {
     "Name": "TRS-80 (Tandy) Enthusiasts (Facebook Group)",
     "URL": "https://www.facebook.com/groups/trs80",
-    "Description": "Active Tandy/Radio Shack community for discussion, trading, help, and sharing.",
+    "Description": "Facebook group for TRS-80 emulation fans, a small group about running TRS-80 software on emulators.",
     "Category": "Communities & Forums, YouTube & Social Channels",
     "Brands": "Tandy/Radio Shack",
     "Language": "English",
@@ -6453,15 +6363,6 @@
     "ID": "vintage-computer-federation-museum-infoage"
   },
   {
-    "Name": "Vintage Computer Federation (VCFed) (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/vcfed",
-    "Description": "Active Various community for discussion, trading, help, and sharing.",
-    "Category": "Communities & Forums, Hardware & Parts, YouTube & Social Channels",
-    "Brands": "Various",
-    "Language": "English",
-    "ID": "vintage-computer-federation-vcfed-facebook-group"
-  },
-  {
     "Name": "Vintage Computer.net - Sony",
     "URL": "http://www.vintagecomputer.net/sony/",
     "Description": "Collection of Sony vintage computers including specifications, photographs, and documentation.",
@@ -6545,7 +6446,7 @@
   {
     "Name": "Walker Computer Solutions (Facebook)",
     "URL": "https://facebook.com/walkercomputersol",
-    "Description": "Active Atari & PC community for discussion, trading, help, and sharing.",
+    "Description": "Facebook page for Walker Computer Solutions, a community for Atari and PC fans to discuss, trade, and share help.",
     "Category": "Hardware & Parts, Repair & Services, YouTube & Social Channels",
     "Brands": "Atari, PC",
     "Language": "English",
@@ -6651,15 +6552,6 @@
     "ID": "world-of-spectrum"
   },
   {
-    "Name": "World of Spectrum Community (Facebook Group)",
-    "URL": "https://www.facebook.com/groups/worldofspectrum",
-    "Description": "Active Sinclair/ZX community for discussion, trading, help, and sharing.",
-    "Category": "Communities & Forums, YouTube & Social Channels",
-    "Brands": "Sinclair/ZX",
-    "Language": "English",
-    "ID": "world-of-spectrum-community-facebook-group"
-  },
-  {
     "Name": "Wulff Den",
     "URL": "https://www.youtube.com/WulffDen",
     "Description": "Wulff Den covers retro Nintendo hardware, mods, repairs, and gaming.",
@@ -6752,7 +6644,7 @@
   {
     "Name": "Zee Mehciz (Facebook)",
     "URL": "https://www.facebook.com/retrotecharcade",
-    "Description": "Active Atari community for discussion, trading, help, and sharing.",
+    "Description": "Facebook page for Z's RetroTech Arcade, an Atari-focused page for retro tech fans to discuss, trade, and share help.",
     "Category": "Hardware & Parts, YouTube & Social Channels",
     "Brands": "Atari",
     "Language": "English",
