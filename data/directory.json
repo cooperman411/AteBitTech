@@ -308,7 +308,7 @@
   {
     "Name": "Amibay",
     "URL": "https://www.amibay.com/",
-    "Description": "Marketplace covering Amiga, Commodore, Atari, Spectrum, others",
+    "Description": "Retro-computing marketplace and forum for buying, selling, and trading Amiga, Commodore, Atari, and Spectrum hardware, with 24,879 members.",
     "Category": "Communities & Forums, Repair & Services",
     "Brands": "Amiga, Atari, Commodore, Sinclair/ZX",
     "Language": "English",
@@ -326,7 +326,7 @@
   {
     "Name": "Amiga Addict Magazine",
     "URL": "https://www.amiga-addict.com/",
-    "Description": "Modern print and digital magazine for the Amiga community",
+    "Description": "Amiga Addict, a print and digital magazine for Amiga users, with interviews, game reviews, and hardware coverage.",
     "Category": "Communities & Forums, Hardware & Parts, News & Blogs, Repair & Services",
     "Brands": "Amiga",
     "Language": "English",
@@ -353,7 +353,7 @@
   {
     "Name": "Amiga Kit",
     "URL": "https://amigakit.amiga.store/",
-    "Description": "Amiga hardware, FPGA recreations, replacement parts",
+    "Description": "Amiga Kit, the Amiga store for hardware, FPGA recreations, and replacement parts, plus modern A600GS and A1200GS systems.",
     "Category": "Emulation & FPGA, Hardware & Parts, Repair & Services, Vendors & Stores",
     "Brands": "Amiga",
     "Language": "English",
@@ -385,15 +385,6 @@
     "Brands": "Amiga",
     "Language": "English, German",
     "ID": "amiga-resource-resource-cx"
-  },
-  {
-    "Name": "AmigaLive / Amiga Community Discord",
-    "URL": "https://discord.com/invite/r8pZTyV",
-    "Description": "General Amiga community, for all models",
-    "Category": "Communities & Forums, Repair & Services",
-    "Brands": "Amiga",
-    "Language": "English",
-    "ID": "amigalive-amiga-community-discord"
   },
   {
     "Name": "Amiga.org",
@@ -578,7 +569,7 @@
   {
     "Name": "Arcade Shopper",
     "URL": "https://www.arcadeshopper.com/",
-    "Description": "TI-99/4A parts, peripherals, ICs, repair components",
+    "Description": "Store for arcade games, pinball, and classic computers, with TI-99/4A parts, peripherals, and repair components.",
     "Category": "Hardware & Parts, Repair & Services, Vendors & Stores",
     "Brands": "TI, Various",
     "Language": "English",
@@ -776,7 +767,7 @@
   {
     "Name": "B&C ComputerVisions",
     "URL": "https://www.myatari.com/",
-    "Description": "Long-time Atari dealer, hardware, software, repairs",
+    "Description": "Long-running Atari dealer for 8-bit, ST, 2600, 7800, 5200, Jaguar, and Lynx hardware, software, and games, with repairs.",
     "Category": "Hardware & Parts, Repair & Services, Vendors & Stores",
     "Brands": "Atari",
     "Language": "English",
@@ -848,7 +839,7 @@
   {
     "Name": "Best Electronics",
     "URL": "https://www.best-electronics-ca.com/",
-    "Description": "Atari 2600/5200/7800 parts, Atari 8-bit and ST",
+    "Description": "Atari parts specialist with 5,000-plus OEM parts for the 2600, 5200, 7800, 8-bit, and ST, plus joysticks and tech tips.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Atari",
     "Language": "English",
@@ -1046,7 +1037,7 @@
   {
     "Name": "Byte Cellar",
     "URL": "https://www.bytecellar.com/",
-    "Description": "Vintage Apple, Amiga, Atari articles and setups",
+    "Description": "Vintage-computing weblog with articles and setups for Apple II, Amiga, Atari, and DOS PCs, plus an annual holiday demo roundup.",
     "Category": "News & Blogs",
     "Brands": "Amiga, Apple, Atari",
     "Language": "English",
@@ -1316,7 +1307,7 @@
   {
     "Name": "Chris’s Acorns",
     "URL": "https://www.chrisacorns.computinghistory.org.uk/",
-    "Description": "Acorn hardware documentation and archive",
+    "Description": "Chris's Acorns, a personal archive of Acorn computers from the System 1 to the DeskLite, with scanned documents and photos.",
     "Category": "Documentation & Wikis",
     "Brands": "Acorn/BBC",
     "Language": "English",
@@ -1647,18 +1638,9 @@
     "ID": "computing-history-sony"
   },
   {
-    "Name": "Console Wizard",
-    "URL": "https://www.consolewizard.co.uk/",
-    "Description": "Console and retro computer recap kits, repair services",
-    "Category": "Hardware & Parts, Repair & Services, Vendors & Stores",
-    "Brands": "Various",
-    "Language": "English",
-    "ID": "console-wizard"
-  },
-  {
     "Name": "Console5",
     "URL": "https://console5.com/store/",
-    "Description": "Capacitor kits, replacement parts for consoles and handhelds",
+    "Description": "Console5, a shop for DIY repair and upgrade parts for vintage game consoles, with capacitor kits, AV mods, and free repair guides.",
     "Category": "Hardware & Parts, Repair & Services, Vendors & Stores",
     "Brands": "Various",
     "Language": "English",
@@ -1676,7 +1658,7 @@
   {
     "Name": "CPC Wiki Forum",
     "URL": "https://www.cpcwiki.eu/forum/",
-    "Description": "Amstrad CPC user forums and marketplace",
+    "Description": "Amstrad CPC forum with 243,000 posts on hardware, software, programming, and emulators, plus classifieds for buying and selling.",
     "Category": "Communities & Forums, Documentation & Wikis",
     "Brands": "Amstrad",
     "Language": "English",
@@ -1757,7 +1739,7 @@
   {
     "Name": "Dan Wood Leftfield and Vintage Tech (YouTube)",
     "URL": "https://www.youtube.com/@danwood_uk",
-    "Description": "Amiga, Commodore, retro PC explorations",
+    "Description": "Dan Wood's YouTube channel, running since 2008, on classic computers and consoles, from the Amiga 4000 to the Commodore 64 Ultimate.",
     "Category": "YouTube & Social Channels",
     "Brands": "Amiga, Commodore, PC",
     "Language": "English",
@@ -1775,7 +1757,7 @@
   {
     "Name": "Dave's Garage",
     "URL": "https://www.youtube.com/davesgarage",
-    "Description": "Retro coding, operating systems, vintage Microsoft stories",
+    "Description": "Dave Plummer's YouTube channel on Windows history, retro coding, and vintage Microsoft stories, from the original Task Manager author.",
     "Category": "YouTube & Social Channels",
     "Brands": "PC",
     "Language": "English",
@@ -1838,7 +1820,7 @@
   {
     "Name": "Defence-Force (Oric)",
     "URL": "https://forum.defence-force.org/",
-    "Description": "Oric community forums, marketplace for parts",
+    "Description": "Oric community forum with 34,500 posts on games, demos, emulators, and programming, plus hardware hacks and a marketplace.",
     "Category": "Communities & Forums, Hardware & Parts",
     "Brands": "Oric",
     "Language": "English",
@@ -1937,7 +1919,7 @@
   {
     "Name": "DOS Nostalgia (X)",
     "URL": "https://twitter.com/dosnostalgia",
-    "Description": "PC news, retro finds, and community on X/Twitter.",
+    "Description": "DOS Nostalgia on X, sharing PC news, retro finds, and community posts about DOS-era computing.",
     "Category": "Software & Games, YouTube & Social Channels",
     "Brands": "PC",
     "Language": "English",
@@ -2036,7 +2018,7 @@
   {
     "Name": "Emmy Bear Retro",
     "URL": "https://retro.emmybear.shop",
-    "Description": "Greaseweazle, ZuluSCSI/IDE, retro-themed gear.",
+    "Description": "Emmy Bear's Tindie shop, designing retro PC parts to replace missing or broken ones, with Greaseweazle, ZuluSCSI, and IDE adapters.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Various",
     "Language": "English",
@@ -2063,7 +2045,7 @@
   {
     "Name": "Enterprise Forever",
     "URL": "https://enterpriseforever.com/",
-    "Description": "Enterprise 128 community and resources",
+    "Description": "Enterprise 128 közösség és fórum játékokkal, emulátorokkal és hardverrel. Forum and community for the Enterprise 128 home computer, with games, emulators, and hardware.",
     "Category": "Communities & Forums",
     "Brands": "Enterprise",
     "Language": "English",
@@ -2171,7 +2153,7 @@
   {
     "Name": "FPGA Arcade Replay",
     "URL": "https://www.fpgaarcade.com/",
-    "Description": "FPGA arcade and retro computer recreations",
+    "Description": "FPGA Arcade Replay, a multipurpose FPGA board that recreates Amiga, Atari, and arcade machines, with cores for 20-plus classic systems.",
     "Category": "Emulation & FPGA",
     "Brands": "Various",
     "Language": "English",
@@ -2450,7 +2432,7 @@
   {
     "Name": "Happy Hardwear",
     "URL": "https://happyhardwear.etsy.com",
-    "Description": "PCB-based jewelry and wearable tech with retro motifs.",
+    "Description": "Happy Hardwear, an Etsy shop for wearable circuit boards inspired by vintage tech, with PCB jewelry and retro-motif charms.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Various",
     "Language": "English",
@@ -2522,7 +2504,7 @@
   {
     "Name": "HotHardware — C64 on Raspberry Pi",
     "URL": "https://hothardware.com/reviews/commodore-64-emulator-with-raspberry-pi-diy",
-    "Description": "Guide to building a Commodore 64 emulation system on a Raspberry Pi.",
+    "Description": "HotHardware guide to building a Commodore 64 emulator with a Raspberry Pi Zero and Combian 64, for under $50.",
     "Category": "News & Blogs",
     "Brands": "Commodore",
     "Language": "English",
@@ -2603,7 +2585,7 @@
   {
     "Name": "Indie Retro News",
     "URL": "https://www.indieretronews.com/",
-    "Description": "Daily news on retro computing, indie games, and scene releases",
+    "Description": "Daily news on retro computing and indie games, covering new releases for Amiga, C64, ZX Spectrum, Amstrad, and more.",
     "Category": "News & Blogs",
     "Brands": "Various",
     "Language": "English",
@@ -2818,8 +2800,8 @@
   },
   {
     "Name": "Jon Elson",
-    "URL": "https://picosysystems.store",
-    "Description": "Jon Elson VAX/VMS DEC 1980's Minicomputers",
+    "URL": "https://pico-systems.com/",
+    "Description": "Jon Elson's Pico Systems site, with his computer history from PDP-5 and PDP-11 to the VAX 11/780, plus motion-control and nuclear instruments.",
     "Category": "Hardware & Parts, Vendors & Stores",
     "Brands": "Various",
     "Language": "English",
@@ -2963,7 +2945,7 @@
   {
     "Name": "LA 3D Printer Repair",
     "URL": "https://www.la3dpr.com",
-    "Description": "3D printer repair and services useful for retro part fabrication.",
+    "Description": "Dedicated 3D printer repair shop in Los Angeles, in business since 2018, with a print farm and consulting for retro part fabrication.",
     "Category": "Hardware & Parts, Repair & Services",
     "Brands": "Various",
     "Language": "English",
@@ -2981,7 +2963,7 @@
   {
     "Name": "Larry Bundy Jr (Guru Larry) (YouTube)",
     "URL": "https://www.youtube.com/@Larry/videos",
-    "Description": "Gaming history. Humorous docs.",
+    "Description": "Larry Bundy Jr's YouTube channel with humorous gaming documentaries and retrospectives on obscure, weird, and funny video game history.",
     "Category": "Hardware & Parts, YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -3188,7 +3170,7 @@
   {
     "Name": "Macintosh Repository",
     "URL": "https://www.macintoshrepository.org/",
-    "Description": "Macintosh abandonware archive, large software collection",
+    "Description": "Huge archive of classic Mac software, with 4.3 million files served, plus in-browser emulation of Mac OS 7, 8, and 9.",
     "Category": "Software & Games",
     "Brands": "Apple",
     "Language": "English",
@@ -3229,15 +3211,6 @@
     "Brands": "Apple, Sega, Atari, Various",
     "Language": "English",
     "ID": "mamedev"
-  },
-  {
-    "Name": "Manila Gear",
-    "URL": "https://www.maniladirect.com/",
-    "Description": "Apple II peripherals and modern upgrades",
-    "Category": "Repair & Services, Vendors & Stores",
-    "Brands": "Apple",
-    "Language": "English",
-    "ID": "manila-gear"
   },
   {
     "Name": "MARCHintosh",
@@ -3296,7 +3269,7 @@
   {
     "Name": "MDCon",
     "URL": "https://mdcon.live",
-    "Description": "Community dedicated to preserving and promoting MiniDisc technology.",
+    "Description": "Community dedicated to preserving and promoting MiniDisc, with disc swaps, a road show at vintage computer festivals, and project support.",
     "Category": "Communities & Forums, Hardware & Parts",
     "Brands": "MiniDisc",
     "Language": "English",
@@ -3422,7 +3395,7 @@
   {
     "Name": "MiSTer FPGA GitHub",
     "URL": "https://github.com/MiSTer-devel",
-    "Description": "Open source FPGA cores for many retro systems",
+    "Description": "MiSTer-devel on GitHub, home of the open-source FPGA cores for MiSTer, covering arcade boards, MSX, Atari, PC-88, and more.",
     "Category": "Emulation & FPGA",
     "Brands": "Various",
     "Language": "English",
@@ -3449,7 +3422,7 @@
   {
     "Name": "MITS Altair Simulator",
     "URL": "https://s2js.com/altair/",
-    "Description": "Browser-based MITS Altair 8800 simulator running CP/M in JavaScript.",
+    "Description": "Faithful browser-based MITS Altair 8800 simulator in JavaScript, with a working Intel 8080, switch panel, and original Microsoft BASIC.",
     "Category": "Emulation & FPGA",
     "Brands": "Altair",
     "Language": "English",
@@ -3773,7 +3746,7 @@
   {
     "Name": "oldbytes.space (Mastodon)",
     "URL": "https://oldbytes.space/",
-    "Description": "Dedicated Mastodon instance for retro tech.",
+    "Description": "oldbytes.space, a Mastodon instance dedicated to retro tech, run by the Byte Cellar author.",
     "Category": "Hardware & Parts, YouTube & Social Channels",
     "Brands": "Various",
     "Language": "English",
@@ -3845,7 +3818,7 @@
   {
     "Name": "Open Source Scan Converter (OSSC)",
     "URL": "https://github.com/marqs85/ossc",
-    "Description": "FPGA-based video upscaler for retro consoles/computers",
+    "Description": "Open-source scan converter that connects retro consoles and home computers to modern displays with low-latency FPGA video upscaling.",
     "Category": "Emulation & FPGA, Hardware & Parts",
     "Brands": "Various",
     "Language": "English",
