@@ -1207,7 +1207,7 @@
   },
   {
     "Name": "Capcom Arcade Stadium",
-    "URL": "https://www.capcom-arcade-stadium.com/",
+    "URL": "https://www.capcom-games.com/cas/",
     "Description": "カプコンのクラシックなアーケードゲームを収録した公式コレクション。追加ゲームパックを購入でき、PlayStation 4、Xbox One、Nintendo Switch、Steam向けに配信されました。 Official collection of Capcom classic arcade games, with additional game packs available, released for PlayStation 4, Xbox One, Nintendo Switch and Steam.",
     "Category": "Software & Games",
     "Brands": "Various",
@@ -2185,15 +2185,6 @@
     "Brands": "Various",
     "Language": "English",
     "ID": "frogfind"
-  },
-  {
-    "Name": "FrogFind NG",
-    "URL": "http://frogfindng.neomode.cc/",
-    "Description": "Python reimplementation of FrogFind that proxies and simplifies modern websites into plain HTML for vintage computers, with web search, article reading, image conversion, news, weather and reference tools.",
-    "Category": "Web Tools & Browsers, Internet & Networking",
-    "Brands": "Commodore, Amiga, Apple, PC",
-    "Language": "English",
-    "ID": "frogfind-ng"
   },
   {
     "Name": "FS-UAE",
@@ -6667,5 +6658,14 @@
     "Brands": "Various",
     "Language": "English",
     "ID": "partlyobsolete-com"
+  },
+  {
+    "Name": "Action Retro (GitHub)",
+    "URL": "https://github.com/ActionRetro",
+    "Description": "Action Retro's GitHub, with the FrogFind search engine source, Linux on a 4MB Mac Plus, 68k.news, and other classic Mac and retro projects.",
+    "Category": "Software & Games",
+    "Brands": "Apple",
+    "Language": "English",
+    "ID": "action-retro-github"
   }
 ]
