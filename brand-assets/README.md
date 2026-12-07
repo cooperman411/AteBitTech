@@ -10,3 +10,7 @@ The site still references the original root-level asset paths, so those files re
 - `mascot.svg`, `RetroDino.png`, `RetroDino.lightbg.png`, `RetroDisk.png` — mascot and artwork
 - `favicon.svg`, `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png` — site icons
 - `VT323-Regular.ttf` — site display typeface
+
+## Printable wordmarks
+
+Transparent PNG and SVG versions are available for light and dark backgrounds. PNG exports are 3210 × 480 pixels at 300 DPI. The SVG files contain embedded pixel artwork.
