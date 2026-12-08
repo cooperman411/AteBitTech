@@ -92,6 +92,12 @@
       <label><input type="radio" name="item-type" value="Other Vintage Computing"><span>Other</span></label>
       </div>
     </fieldset>
+    <fieldset>
+      <legend>Buying</legend>
+      <div class="guide-options">
+        <label><input type="checkbox" id="filter-bin"><span>Buy It Now only</span></label>
+      </div>
+    </fieldset>
     <div class="guide-filters">
       <div><label for="filter-brand">Brand</label>
 <select id="filter-brand">
@@ -226,12 +232,22 @@ const CAT_TO_ID = {
     'Other Vintage Computing': '4193'
   };
 
+const CATEGORY_LABELS = {
+  'Vintage Computers & Mainframes': 'Systems',
+  'Vintage Parts & Accessories': 'Parts',
+  'Vintage Manuals & Merchandise': 'Manuals & merch',
+  'Other Vintage Computing': 'Other'
+};
+
+const CATEGORY_ORDER = ['Systems', 'Parts', 'Manuals & merch', 'Other'];
+
 const $ = id => document.getElementById(id);
 const form = $('guide-search');
 const status = $('guide-status');
 const el = {
   si: $('search-input'), res: $('search-results'),
-  fb: $('filter-brand'), fc: form.elements.namedItem('item-type'), fsort: $('filter-sort')
+  fb: $('filter-brand'), fc: form.elements.namedItem('item-type'), fsort: $('filter-sort'),
+  fbin: $('filter-bin')
 };
 let currency = 'USD';
 let allItems = [];
@@ -270,6 +286,7 @@ function applyUrlParams() {
   }
   const sort = params.get('sort');
   if (sort && [...el.fsort.options].some(o => o.value === sort)) el.fsort.value = sort;
+  if (params.get('bin') === '1') el.fbin.checked = true;
   return Boolean(q || brand);
 }
 
@@ -283,6 +300,7 @@ function syncUrl() {
   const type = el.fc.value;
   if (type) params.set('type', type);
   if (el.fsort.value) params.set('sort', el.fsort.value);
+  if (el.fbin.checked) params.set('bin', '1');
   history.replaceState(null, '', params.toString() ? '/store/?' + params.toString() : '/store/');
 }
 
@@ -317,14 +335,35 @@ async function search() {
   render();
 }
 
+function summarizePrices(prices) {
+  const sorted = [...prices].sort((a, b) => a - b);
+  const median = sorted.length % 2
+    ? sorted[(sorted.length - 1) / 2]
+    : (sorted[sorted.length / 2 - 1] + sorted[sorted.length / 2]) / 2;
+  return { min: sorted[0], max: sorted[sorted.length - 1], median: Math.round(median) };
+}
+
 function listingSummary(items) {
   const count = items.length + (items.length === 1 ? ' listing' : ' listings');
-  const prices = items.map(item => item.price).filter(price => Number.isFinite(price)).sort((a, b) => a - b);
-  if (!prices.length) return count;
-  const median = prices.length % 2
-    ? prices[(prices.length - 1) / 2]
-    : (prices[prices.length / 2 - 1] + prices[prices.length / 2]) / 2;
-  return `${count} · ${formatPrice(prices[0], currency)}–${formatPrice(prices[prices.length - 1], currency)} · typically around ${formatPrice(Math.round(median), currency)}`;
+  const byCategory = new Map();
+  for (const item of items) {
+    if (!Number.isFinite(item.price)) continue;
+    const label = CATEGORY_LABELS[item.category] || 'Other';
+    if (!byCategory.has(label)) byCategory.set(label, []);
+    byCategory.get(label).push(item.price);
+  }
+  if (!byCategory.size) return count;
+  if (byCategory.size === 1) {
+    const stats = summarizePrices([...byCategory.values()][0]);
+    return `${count} · ${formatPrice(stats.min, currency)}–${formatPrice(stats.max, currency)} · typically around ${formatPrice(stats.median, currency)}`;
+  }
+  const parts = [...byCategory]
+    .sort((a, b) => CATEGORY_ORDER.indexOf(a[0]) - CATEGORY_ORDER.indexOf(b[0]))
+    .map(([label, prices]) => {
+      const stats = summarizePrices(prices);
+      return `${label} typically ${formatPrice(stats.median, currency)} (${prices.length})`;
+    });
+  return `${count} · ${parts.join(' · ')}`;
 }
 
 function render() {
@@ -340,6 +379,9 @@ function render() {
         .filter(item => item.systemRank > 0);
     } else if (category) {
       items = items.filter(item => item._cat === category);
+    }
+    if (el.fbin.checked) {
+      items = items.filter(item => (item.buyingOptions || []).includes('FIXED_PRICE'));
     }
     if (sort) {
       const direction = sort === 'price_desc' ? -1 : 1;
@@ -391,6 +433,11 @@ function render() {
       ? 'Asking price: ' + formatPrice(item.price, item.currency || currency)
       : 'Asking price unavailable';
     body.append(title, price);
+    const buyType = document.createElement('p');
+    buyType.className = 'listing-buytype';
+    const options = item.buyingOptions || [];
+    buyType.textContent = options.includes('FIXED_PRICE') ? 'Buy It Now' : options.includes('AUCTION') ? 'Auction' : '';
+    if (buyType.textContent) body.append(buyType);
     if (item.condition && item.condition !== 'Unknown') {
       const condition = document.createElement('p');
       condition.className = 'listing-condition';
@@ -421,7 +468,10 @@ function render() {
     search();
   });
   form.addEventListener('change', event => {
-    if (event.target === el.fsort) {
+    if (event.target === el.fbin) {
+      syncUrl();
+      if (allItems.length) render();
+    } else if (event.target === el.fsort) {
       if (allItems.length) render();
     } else if (event.target.matches('#filter-brand, [name=marketplace], [name=item-type]')) {
       if (buildWorkerUrl() || searchId) search();

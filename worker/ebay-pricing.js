@@ -330,7 +330,8 @@ export default {
           category: cls.category,
           catName: KNOWN_CATS[cls.catId] || cls.category,
           categoryId: cls.catId,
-          brand: item.brand || ''
+          brand: item.brand || '',
+          buyingOptions: Array.isArray(item.buyingOptions) ? item.buyingOptions : []
         });
       }
 

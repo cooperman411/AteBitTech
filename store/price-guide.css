@@ -110,6 +110,7 @@
 .listing-body h2 { margin: 0; font-size: 1.05rem; overflow-wrap: anywhere; }
 .listing-price { margin: 8px 0 4px; font-weight: 750; }
 .listing-condition { margin: 0 0 4px; color: var(--muted); }
+.listing-buytype { margin: 0 0 4px; color: var(--muted); font-weight: 650; }
 .listing-body a { display: inline-block; padding-block: 5px; font-weight: 650; }
 .guide-footer { border-top: 1px solid var(--border); font-size: .9rem; }
 .guide-chips {
