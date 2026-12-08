@@ -60,7 +60,7 @@ export function requestedSystemRank(title, keyword, brand) {
   if (matchesAppleII(text, requested)) return 2;
   // Mac II models are useful secondary results for a broad Apple II search.
   if (requested === 'family' && !/\b(?:prop|replica|clone|compatible)\b/.test(text) &&
-      /\b(?:macintosh|mac)\s+(?:(?:classic|lc|performa)\s+)?ii(?:ci|cx|fx|si|vi|vx|x)?\b/.test(text)) return 1;
+      /\b(?:macintosh|mac)\s+(?:(?:classic|lc|performa)\s+)?ii(?:ci|cx|fx|si|vi|vx|x)?\b/.test(text)) return 0.5;
   return 0;
 }
 
