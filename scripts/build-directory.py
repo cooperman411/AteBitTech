@@ -14,6 +14,7 @@ from collections import Counter
 from pathlib import Path
 import re
 import sys
+import urllib.parse
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -163,6 +164,19 @@ def render_llms(entries: list[dict[str, str]], brand_hrefs: dict[str, str]) -> s
     )
 
 
+def store_brand_options() -> set[str]:
+    """Brand values the Price Guide's filter accepts, read from store/index.html."""
+    store = (ROOT / "store" / "index.html").read_text(encoding="utf-8")
+    match = re.search(r'<select id="filter-brand">(.*?)</select>', store, flags=re.DOTALL)
+    if not match:
+        raise ValueError("store brand select not found in store/index.html")
+    return {
+        html.unescape(value)
+        for value in re.findall(r'<option value="([^"]*)">', match.group(1))
+        if value
+    }
+
+
 def proposed_outputs(entries: list[dict[str, str]]) -> dict[Path, str]:
     outputs: dict[Path, str] = {}
     index_path = ROOT / "index.html"
@@ -186,6 +200,7 @@ def proposed_outputs(entries: list[dict[str, str]]) -> dict[Path, str]:
     outputs[classic_index_path] = render_classic_index(classic_index, entries_by_brand, len(entries))
     brand_hrefs = {brand: href for href, brand in links}
     outputs[ROOT / "llms.txt"] = render_llms(entries, brand_hrefs)
+    store_brands = store_brand_options()
 
     all_path = ROOT / "classic" / "all.html"
     all_source = replace_classic_list(all_path.read_text(encoding="utf-8"), entries)
@@ -202,6 +217,26 @@ def proposed_outputs(entries: list[dict[str, str]]) -> dict[Path, str]:
             rf"\g<1>{len(entries_by_brand[brand])}\g<2>",
             source,
         )
+        if brand != "Various":
+            if brand in store_brands:
+                shop_url = "/store/?brand=" + urllib.parse.quote_plus(brand)
+            else:
+                shop_url = "/store/?q=" + urllib.parse.quote_plus(brand)
+            shop_html = (
+                f'<p class="shop-link"><a href="{shop_url}">'
+                f"See {html.escape(brand)} listings on eBay</a></p>"
+            )
+            if re.search(r'<p class="shop-link">.*?</p>', source):
+                source = re.sub(r'<p class="shop-link">.*?</p>', shop_html, source, count=1)
+            elif re.search(r"<p><strong>\d+ entries</strong></p>", source):
+                source = re.sub(
+                    r"(<p><strong>\d+ entries</strong></p>)",
+                    r"\g<1>" + "\n" + shop_html,
+                    source,
+                    count=1,
+                )
+            else:
+                raise ValueError(f"classic brand page has no entry-count line: classic/{href}")
         outputs[path] = source
     return outputs
 
