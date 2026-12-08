@@ -10,9 +10,9 @@
     "Language"
   ],
   "protectedFiles": {
-    "store/index.html": "8207ee697e7f11d11087dd400bb7edc0ea94ca3ed22de83bc6214014ad96d3ed",
-    "worker/README.md": "2886c8d5e4e59281cf3695e6be4e0a130a3426a31bb4400a97a5a227d9ec4719",
-    "worker/ebay-pricing.js": "da40f5b778a3c18d09f4322cc7eb53c4d26a4b53623918d76c3dbd9d2e202f9b",
+    "store/index.html": "e116df652fe569c7d2386afd0f6ad23869c3931b52e1b39c5f0171e0d373dde9",
+    "worker/README.md": "c4af823abdc08c9598a43c6cca4e203604ba66e60b04c5ba018f1f7ff33561e2",
+    "worker/ebay-pricing.js": "2e00c254f0406193b93392b6151eade19c8beb3bf1a5f43847157edbedef0404",
     "worker/wrangler.toml": "6a04ae7ac8f513eaf8223860252c2b4873fa8435126d272d60a4316e5e23e16f"
   },
   "protectedDirectories": {

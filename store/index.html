@@ -66,7 +66,12 @@
 </header>
 <main class="guide" id="main" tabindex="-1">
   <h1>Price Guide</h1>
-  <p class="guide-intro">Browse current fixed-price eBay listings for vintage computers, parts, and accessories.</p>
+  <p class="guide-intro">Browse eBay listings for vintage computers, parts, and accessories.</p>
+  <div class="guide-chips">
+    <button type="button" id="auction-toggle" aria-pressed="false">Browse auctions</button>
+  </div>
+  <p class="price-guide-status">Price guidance uses current eBay Buy It Now prices. Shipping and any additional tax are excluded. Check the listing for shipping to your location.</p>
+  <p class="price-guide-status" id="auction-note" hidden>Bids can change before an auction ends.</p>
   <form class="guide-search" id="guide-search" role="search">
     <label for="search-input">Search listings</label>
     <div class="guide-query">
@@ -158,14 +163,13 @@
     <button type="button" data-q="Atari 2600">Atari 2600</button>
     <button type="button" data-q="Apple II">Apple II</button>
   </div>
-  <p class="price-guide-status">Asking prices exclude shipping and tax. Sold-price comparisons are unavailable.</p>
   <p class="price-guide-status" id="systems-note" hidden>Systems matches likely computers using listing titles. Check the listing for condition and what’s included.</p>
   <noscript><p>Price Guide search requires JavaScript. <a href="/classic/">Browse the Classic directory</a>.</p></noscript>
   <p id="guide-status" role="status" aria-atomic="true"></p>
   <div id="search-results"></div>
 </main>
 <footer class="guide-footer">
-  <p>Listing prices are current eBay asking prices and may change. Some links are eBay Partner Network affiliate links. We may earn a commission on purchases.</p>
+  <p>Some links are eBay Partner Network affiliate links. We may earn a commission on purchases.</p>
   <p><a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a></p>
 </footer>
 
@@ -238,6 +242,8 @@ const MIN_MEDIAN_SAMPLE = 5;
 const $ = id => document.getElementById(id);
 const form = $('guide-search');
 const status = $('guide-status');
+const auctionToggle = $('auction-toggle');
+let auctions = false;
 const el = {
   si: $('search-input'), res: $('search-results'),
   fb: $('filter-brand'), fc: form.elements.namedItem('item-type'), fsort: $('filter-sort')
@@ -248,6 +254,15 @@ let sampleLimited = false;
 let submittedKeyword = "";
 let searchId = 0;
 
+function setAuctionMode(enabled) {
+  auctions = enabled;
+  auctionToggle.setAttribute('aria-pressed', String(enabled));
+  $('auction-note').hidden = !enabled;
+  const label = enabled ? 'Bid' : 'Price';
+  el.fsort.options[1].textContent = label + ': Low to High';
+  el.fsort.options[2].textContent = label + ': High to Low';
+}
+
 function buildWorkerUrl() {
   const keyword = el.si.value.trim();
   const brand = el.fb.value;
@@ -256,6 +271,7 @@ function buildWorkerUrl() {
 
   const url = new URL(API);
   url.searchParams.set('q', query);
+  if (auctions) url.searchParams.set('mode', 'auction');
   url.searchParams.set('marketplace', form.elements.namedItem('marketplace').value);
   const category = CAT_TO_ID[el.fc.value];
   if (category) url.searchParams.set('category', category);
@@ -264,6 +280,7 @@ function buildWorkerUrl() {
 
 function applyUrlParams() {
   const params = new URLSearchParams(location.search);
+  setAuctionMode(params.get('mode') === 'auction');
   const q = params.get('q');
   if (q) el.si.value = q;
   const brand = params.get('brand');
@@ -287,6 +304,7 @@ function syncUrl() {
   const params = new URLSearchParams();
   const keyword = el.si.value.trim();
   if (keyword) params.set('q', keyword);
+  if (auctions) params.set('mode', 'auction');
   if (el.fb.value) params.set('brand', el.fb.value);
   const marketplace = form.elements.namedItem('marketplace').value;
   if (marketplace && marketplace !== 'EBAY_US') params.set('marketplace', marketplace);
@@ -303,15 +321,15 @@ async function search() {
   const url = buildWorkerUrl();
   el.res.replaceChildren();
   $('systems-note').hidden = CAT_TO_ID[el.fc.value] !== '162075';
-  if (!url) { status.textContent = 'Enter a keyword or choose a brand to search.'; return; }
   syncUrl();
-  status.textContent = 'Searching eBay listings…';
+  if (!url) { status.textContent = 'Enter a keyword or choose a brand to search.'; return; }
+  status.textContent = auctions ? 'Searching eBay auctions…' : 'Searching eBay listings…';
   let data;
   try {
     const response = await fetch(url, { signal: AbortSignal.timeout(25000) });
     if (!response.ok) throw new Error('Search request failed');
     data = await response.json();
-    if (!Array.isArray(data?.results)) throw new Error('Invalid search response');
+    if (!Array.isArray(data?.results) || (auctions && data.mode !== 'auction')) throw new Error('Invalid search response');
   } catch {
     if (id !== searchId) return;
     status.textContent = 'Listing search is temporarily unavailable. Please try again.';
@@ -319,7 +337,7 @@ async function search() {
   }
   if (id !== searchId) return;
   if (!data.results.length) {
-    status.textContent = 'No listings found. Try a different keyword, marketplace, or item type.';
+    status.textContent = (auctions ? 'No auctions found.' : 'No listings found.') + ' Try a different keyword, marketplace, or item type.';
     return;
   }
   currency = data.currency || 'USD';
@@ -329,8 +347,10 @@ async function search() {
 }
 
 function listingSummary(items, category) {
-  const count = items.length + (items.length === 1 ? ' listing shown' : ' listings shown');
+  const name = auctions ? 'auction' : 'listing';
+  const count = items.length + ' ' + name + (items.length === 1 ? ' shown' : 's shown');
   const sample = sampleLimited ? count + ' from eBay’s first page' : count;
+  if (auctions) return sample;
   if (!category) return sample + ' · Choose an item type for asking-price details.';
 
   const byKind = new Map();
@@ -356,7 +376,9 @@ function listingSummary(items, category) {
 
 function render() {
     const brand = el.fb.value, category = el.fc.value, sort = el.fsort.value;
-    let items = allItems.map(item => ({ ...item, _brand: detectBrand(item.title || ''), _cat: item.category || 'Other' }));
+    let items = allItems
+      .filter(item => !auctions || !item.endsAt || Date.parse(item.endsAt) > Date.now())
+      .map(item => ({ ...item, _brand: detectBrand(item.title || ''), _cat: item.category || 'Other' }));
     if (BRANDS.some(entry => entry.n === brand) || brand === 'Other' || brand === 'Uncategorized') {
       items = items.filter(item => item._brand === brand);
     }
@@ -414,10 +436,27 @@ function render() {
     title.textContent = item.title || 'Untitled listing';
     const price = document.createElement('p');
     price.className = 'listing-price';
+    const priceLabel = auctions ? (item.bidCount === 0 ? 'Starting bid' : 'Current bid') : 'Asking price';
     price.textContent = Number.isFinite(item.price)
-      ? 'Asking price: ' + formatPrice(item.price, item.currency || currency)
-      : 'Asking price unavailable';
+      ? priceLabel + ': ' + formatPrice(item.price, item.currency || currency)
+      : priceLabel + ' unavailable';
     body.append(title, price);
+    if (auctions) {
+      const details = [];
+      if (Number.isInteger(item.bidCount)) details.push(item.bidCount + (item.bidCount === 1 ? ' bid' : ' bids'));
+      if (item.endsAt) {
+        const time = new Date(item.endsAt).toLocaleString(undefined, {
+          month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZoneName: 'short'
+        });
+        details.push('Ends ' + time);
+      }
+      if (details.length) {
+        const metadata = document.createElement('p');
+        metadata.className = 'listing-condition';
+        metadata.textContent = details.join(' · ');
+        body.append(metadata);
+      }
+    }
     if (item.condition && item.condition !== 'Unknown') {
       const condition = document.createElement('p');
       condition.className = 'listing-condition';
@@ -443,6 +482,10 @@ function render() {
     catch { return false; }
   }
 
+  auctionToggle.addEventListener('click', () => {
+    setAuctionMode(!auctions);
+    search();
+  });
   form.addEventListener('submit', event => {
     event.preventDefault();
     search();

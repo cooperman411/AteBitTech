@@ -24,6 +24,7 @@ const corsHeaders = {
 
 const PAGE_SIZE = 200;
 const FIXED_PRICE = 'FIXED_PRICE';
+const AUCTION = 'AUCTION';
 const systems = '162075';
 const parts = '175690';
 const manualsAndMerch = '14906';
@@ -117,8 +118,10 @@ export default {
     const requestedMarketplace = url.searchParams.get('marketplace');
     const marketplace = Object.hasOwn(MARKETPLACES, requestedMarketplace) ? requestedMarketplace : 'EBAY_US';
     const marketInfo = MARKETPLACES[marketplace];
+    const auctions = url.searchParams.get('mode') === 'auction';
+    const buyingFormat = auctions ? AUCTION : FIXED_PRICE;
     const cacheKey = new Request('https://cache.local/?' + new URLSearchParams({
-      q: query, cat: category, mkt: marketplace, v: 'active-v2'
+      q: query, cat: category, mkt: marketplace, format: buyingFormat, v: 'active-v3'
     }));
 
     try {
@@ -148,7 +151,7 @@ export default {
       if (!accessToken) throw new Error('eBay OAuth returned no access token');
 
       const browseUrl = new URL('https://api.ebay.com/buy/browse/v1/item_summary/search');
-      browseUrl.search = new URLSearchParams({ q: query, limit: String(PAGE_SIZE), filter: 'buyingOptions:{FIXED_PRICE}', fieldgroups: 'EXTENDED,FULL' });
+      browseUrl.search = new URLSearchParams({ q: query, limit: String(PAGE_SIZE), filter: `buyingOptions:{${buyingFormat}}`, fieldgroups: 'EXTENDED,FULL' });
       if (category) browseUrl.searchParams.set('category_ids', category);
       const searchResp = await fetch(browseUrl, {
         headers: {
@@ -168,7 +171,7 @@ export default {
       const seen = new Set();
       for (const item of items) {
         const buyingOptions = Array.isArray(item.buyingOptions) ? item.buyingOptions : [];
-        if (!buyingOptions.includes(FIXED_PRICE) || !item.itemWebUrl || !item.title) continue;
+        if (!buyingOptions.includes(buyingFormat) || !item.itemWebUrl || !item.title) continue;
 
         let listingUrl;
         try {
@@ -187,15 +190,26 @@ export default {
         if (!classification.id) continue;
         seen.add(listingId);
 
-        const price = Number(item.price?.value);
+        const bidCount = Number.isInteger(item.bidCount) && item.bidCount >= 0 ? item.bidCount : null;
+        const endTime = Date.parse(item.itemEndDate);
+        const endsAt = Number.isFinite(endTime) ? item.itemEndDate : null;
+        if (auctions && endsAt && endTime <= Date.now()) continue;
+
+        let amount = item.price;
+        if (auctions) {
+          // A listing offering both formats can carry a separate Buy It Now price.
+          const startingPrice = bidCount === 0 && !buyingOptions.includes(FIXED_PRICE) ? item.price : null;
+          amount = item.currentBidPrice ?? startingPrice;
+        }
+        const price = Number(amount?.value);
         for (const [key, value] of Object.entries(TRACKING_PARAMS)) {
           listingUrl.searchParams.set(key, value);
         }
 
         results.push({
           title: item.title,
-          price: Number.isFinite(price) && price > 0 && item.price?.currency ? price : null,
-          currency: item.price?.currency || marketInfo.currency,
+          price: Number.isFinite(price) && price > 0 && amount?.currency ? price : null,
+          currency: amount?.currency || marketInfo.currency,
           image: item.image?.imageUrl || item.thumbnailImages?.[0]?.imageUrl || '',
           url: listingUrl.href,
           condition: item.condition || 'Unknown',
@@ -205,7 +219,8 @@ export default {
           categoryId: classification.id,
           listingKind: classification.kind,
           brand: item.brand || '',
-          buyingOptions
+          buyingOptions,
+          ...(auctions ? { bidCount, endsAt } : {})
         });
       }
 
@@ -217,9 +232,10 @@ export default {
         currency: marketInfo.currency,
         currencySymbol: marketInfo.symbol,
         results,
+        mode: auctions ? 'auction' : 'fixed-price',
         sampleLimited: Boolean(data.next) || data.total > items.length,
         cached_at: new Date().toISOString()
-      }, { headers: { ...corsHeaders, 'Cache-Control': 'public, max-age=300' } });
+      }, { headers: { ...corsHeaders, 'Cache-Control': auctions ? 'public, max-age=30' : 'public, max-age=300' } });
 
       try { await caches.default.put(cacheKey, response.clone()); } catch {}
       return response;
