@@ -112,6 +112,32 @@
 .listing-condition { margin: 0 0 4px; color: var(--muted); }
 .listing-body a { display: inline-block; padding-block: 5px; font-weight: 650; }
 .guide-footer { border-top: 1px solid var(--border); font-size: .9rem; }
+.guide-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 16px 0 4px;
+}
+.guide-chips span { color: var(--muted); font-weight: 650; }
+.guide-chips button {
+  padding: 7px 12px;
+  border: 1px solid var(--control-border);
+  border-radius: 6px;
+  background: var(--card);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+.listing-body a.listing-cta {
+  margin-top: 8px;
+  padding: 9px 14px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: var(--on-accent);
+  text-decoration: none;
+}
 @media (max-width: 540px) {
   .guide, .guide-footer { padding: 24px 16px; }
   .guide-search { padding: 14px; }

@@ -61,7 +61,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" id="brand-header">
   <a class="brand" href="/" aria-label="Ate Bit Tech home"><img class="mascot-image" src="/mascot.svg" alt=""><span class="wordmark" aria-hidden="true"></span></a>
-  <nav class="site-nav" aria-label="Site navigation"><a href="/#directory">Directory</a><a href="/store/" aria-current="page">Price Guide</a><a href="https://atebittech.substack.com" target="_blank" rel="noopener">Newsletter</a><a href="/about.html">About</a><a href="/classic/">Retro Site</a></nav>
+  <nav class="site-nav" aria-label="Site navigation"><a href="/#directory">Directory</a><a href="/events.html">Events</a><a href="/store/" aria-current="page">Price Guide</a><a href="https://atebittech.substack.com" target="_blank" rel="noopener">Newsletter</a><a href="/about.html">About</a><a href="/classic/">Retro Site</a></nav>
   <div class="appearance" aria-label="Appearance controls"><button type="button" id="theme-toggle" aria-label="Switch color theme">☀ / ☾</button><button type="button" id="theme-device">Use device setting</button><button type="button" id="hc-toggle" aria-pressed="false">High contrast</button></div>
 </header>
 <main class="guide" id="main" tabindex="-1">
@@ -149,6 +149,15 @@
       </div>
     </div>
   </form>
+  <div class="guide-chips" id="popular-searches">
+    <span>Popular:</span>
+    <button type="button" data-q="Commodore 64">Commodore 64</button>
+    <button type="button" data-q="Amiga 500">Amiga 500</button>
+    <button type="button" data-q="Macintosh">Macintosh</button>
+    <button type="button" data-q="ZX Spectrum">ZX Spectrum</button>
+    <button type="button" data-q="Atari 2600">Atari 2600</button>
+    <button type="button" data-q="Apple II">Apple II</button>
+  </div>
   <p class="price-guide-status">Sold-price comparisons are unavailable.</p>
   <p class="price-guide-status" id="systems-note" hidden>Systems matches likely computers using listing titles. Check the listing for condition and what’s included.</p>
   <noscript><p>Price Guide search requires JavaScript. <a href="/classic/">Browse the Classic directory</a>.</p></noscript>
@@ -243,6 +252,40 @@ function buildWorkerUrl() {
   return url;
 }
 
+function applyUrlParams() {
+  const params = new URLSearchParams(location.search);
+  const q = params.get('q');
+  if (q) el.si.value = q;
+  const brand = params.get('brand');
+  if (brand && [...el.fb.options].some(o => o.value === brand)) el.fb.value = brand;
+  const marketplace = params.get('marketplace');
+  if (marketplace) {
+    const radio = form.querySelector(`[name="marketplace"][value="${marketplace}"]`);
+    if (radio) radio.checked = true;
+  }
+  const type = params.get('type');
+  if (type !== null) {
+    const radio = form.querySelector(`[name="item-type"][value="${type}"]`);
+    if (radio) radio.checked = true;
+  }
+  const sort = params.get('sort');
+  if (sort && [...el.fsort.options].some(o => o.value === sort)) el.fsort.value = sort;
+  return Boolean(q || brand);
+}
+
+function syncUrl() {
+  const params = new URLSearchParams();
+  const keyword = el.si.value.trim();
+  if (keyword) params.set('q', keyword);
+  if (el.fb.value) params.set('brand', el.fb.value);
+  const marketplace = form.elements.namedItem('marketplace').value;
+  if (marketplace && marketplace !== 'EBAY_US') params.set('marketplace', marketplace);
+  const type = el.fc.value;
+  if (type) params.set('type', type);
+  if (el.fsort.value) params.set('sort', el.fsort.value);
+  history.replaceState(null, '', params.toString() ? '/store/?' + params.toString() : '/store/');
+}
+
 async function search() {
   const id = ++searchId;
   allItems = [];
@@ -251,6 +294,7 @@ async function search() {
   el.res.replaceChildren();
   $('systems-note').hidden = CAT_TO_ID[el.fc.value] !== '162075';
   if (!url) { status.textContent = 'Enter a keyword or choose a brand to search.'; return; }
+  syncUrl();
   status.textContent = 'Searching eBay listings…';
   let data;
   try {
@@ -271,6 +315,16 @@ async function search() {
   currency = data.currency || 'USD';
   allItems = data.results;
   render();
+}
+
+function listingSummary(items) {
+  const count = items.length + (items.length === 1 ? ' listing' : ' listings');
+  const prices = items.map(item => item.price).filter(price => Number.isFinite(price)).sort((a, b) => a - b);
+  if (!prices.length) return count;
+  const median = prices.length % 2
+    ? prices[(prices.length - 1) / 2]
+    : (prices[prices.length / 2 - 1] + prices[prices.length / 2]) / 2;
+  return `${count} · ${formatPrice(prices[0], currency)}–${formatPrice(prices[prices.length - 1], currency)} · typically around ${formatPrice(Math.round(median), currency)}`;
 }
 
 function render() {
@@ -298,7 +352,7 @@ function render() {
     if (systemsOnly) items.sort((a, b) => b.systemRank - a.systemRank);
     el.res.replaceChildren();
     status.textContent = items.length
-      ? items.length + (items.length === 1 ? ' listing' : ' listings')
+      ? listingSummary(items)
       : systemsOnly
         ? 'No likely computer systems found. Try a specific model or another marketplace.'
         : 'No items match these filters. Try broadening your search.';
@@ -348,6 +402,7 @@ function render() {
       link.href = item.url;
       link.target = '_blank';
       link.rel = 'noopener sponsored';
+      link.className = 'listing-cta';
       link.textContent = 'View on eBay';
       link.setAttribute('aria-label', 'View on eBay: ' + title.textContent);
       body.append(link);
@@ -372,7 +427,15 @@ function render() {
       if (buildWorkerUrl() || searchId) search();
     }
   });
-  status.textContent = 'Enter a keyword or choose a brand to search.';
+  document.getElementById('popular-searches').addEventListener('click', event => {
+    const button = event.target.closest('button[data-q]');
+    if (!button) return;
+    el.si.value = button.dataset.q;
+    el.fb.value = '';
+    search();
+  });
+  if (!applyUrlParams()) el.si.value = 'Commodore 64';
+  search();
 
 })();
 </script>
