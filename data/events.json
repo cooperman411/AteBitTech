@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-12",
   "events": [
     {
       "id": "retrogamescon-wolfenbuttel-2027-01-30",
@@ -44,6 +44,21 @@
       "country": "Germany",
       "description": "Retro-game fair with games, consoles and related items.",
       "url": "https://retrogamescon.de/",
+      "scheduleStatus": "confirmed"
+    },
+    {
+      "id": "retro-gaming-play-2027-02",
+      "name": "Retro Gaming Play Vol. 6",
+      "category": "gaming",
+      "continent": "Europe",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-14",
+      "timeZone": "Europe/Paris",
+      "city": "Meaux",
+      "subregion": "Île-de-France",
+      "country": "France",
+      "description": "Public retro-gaming festival with arcade, themed displays, guests, games, a raffle and a retro and pop-culture market.",
+      "url": "https://www.retro-gc.fr/news/rgp-2027-save-the-date/",
       "scheduleStatus": "confirmed"
     },
     {
@@ -284,6 +299,21 @@
       "country": "Spain",
       "description": "Classic-technology and video-game fair with museum displays, a play area, vendors, and tournaments.",
       "url": "https://www.retrobarcelona.org/",
+      "scheduleStatus": "confirmed"
+    },
+    {
+      "id": "rio-retrogames-2027",
+      "name": "Rio Retrogames 2027",
+      "category": "both",
+      "continent": "South America",
+      "startDate": "2027-06-05",
+      "endDate": "2027-06-06",
+      "timeZone": "America/Sao_Paulo",
+      "city": "Rio de Janeiro",
+      "subregion": "Rio de Janeiro",
+      "country": "Brazil",
+      "description": "Annual celebration of classic video games and computers, with free play, arcades, exhibits, a retro marketplace and community activities.",
+      "url": "https://rioretrogames.com.br/index.html",
       "scheduleStatus": "confirmed"
     },
     {
@@ -555,6 +585,51 @@
       "description": "Retro-game fair with games, consoles and related items.",
       "url": "https://retrogamescon.de/",
       "scheduleStatus": "confirmed"
+    },
+    {
+      "id": "vcf-midwest-22-2027",
+      "name": "Vintage Computer Festival Midwest 22",
+      "category": "computing",
+      "continent": "North America",
+      "startDate": null,
+      "endDate": null,
+      "timeZone": "America/Chicago",
+      "city": "Schaumburg",
+      "subregion": "Illinois",
+      "country": "United States",
+      "description": "Vintage computing festival in Schaumburg. The Vintage Computer Federation lists September 2027, with exact dates to be announced.",
+      "url": "https://forum.vcfed.org/index.php?goto%2Fpost=&id=1520217",
+      "scheduleStatus": "tba"
+    },
+    {
+      "id": "retro-world-expo-2027",
+      "name": "Retro World Expo 2027",
+      "category": "gaming",
+      "continent": "North America",
+      "startDate": null,
+      "endDate": null,
+      "timeZone": "America/New_York",
+      "city": "Hartford",
+      "subregion": "Connecticut",
+      "country": "United States",
+      "description": "Retro-gaming expo with arcade and pinball play, console gaming, tournaments, vendors, panels and live entertainment.",
+      "url": "https://retroworldexpo.com/",
+      "scheduleStatus": "tba"
+    },
+    {
+      "id": "retro-computer-show-2027",
+      "name": "Retro Computer Show 2027",
+      "category": "both",
+      "continent": null,
+      "startDate": null,
+      "endDate": null,
+      "timeZone": null,
+      "city": null,
+      "subregion": null,
+      "country": null,
+      "description": "Official homepage announces a 2027 exhibition with activities and games/programs for Commodore, Amstrad, MSX, Apple, Atari, IBM PC, Amiga, Sinclair and other systems.",
+      "url": "https://www.retrocomputershow.com/",
+      "scheduleStatus": "tba"
     }
   ]
 }
