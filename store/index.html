@@ -75,7 +75,7 @@
   <form class="guide-search" id="guide-search" role="search">
     <label for="search-input">Search listings</label>
     <div class="guide-query">
-      <input type="search" id="search-input" placeholder="Try Commodore 64, Amiga, or Macintosh">
+      <input type="search" id="search-input">
       <button class="guide-primary" type="submit">Search</button>
     </div>
     <fieldset>
@@ -297,7 +297,6 @@ function applyUrlParams() {
   }
   const sort = params.get('sort');
   if (sort && [...el.fsort.options].some(o => o.value === sort)) el.fsort.value = sort;
-  return Boolean(q || brand);
 }
 
 function syncUrl() {
@@ -505,7 +504,7 @@ function render() {
     el.fb.value = '';
     search();
   });
-  if (!applyUrlParams()) el.si.value = 'Commodore 64';
+  applyUrlParams();
   search();
 
 })();
