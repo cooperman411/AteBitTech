@@ -48,6 +48,7 @@
   min-width: 0;
   border: 0;
 }
+.guide-search .listing-type { margin-top: 16px; }
 .guide-options {
   display: flex;
   flex-wrap: wrap;
