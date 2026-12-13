@@ -67,17 +67,17 @@
 <main class="guide" id="main" tabindex="-1">
   <h1>Price Guide</h1>
   <p class="guide-intro">Browse eBay listings for vintage computers, parts, and accessories.</p>
-  <div class="guide-chips">
-    <button type="button" id="auction-toggle" aria-pressed="false">Browse auctions</button>
-  </div>
-  <p class="price-guide-status">Price guidance uses current eBay Buy It Now prices. Shipping and any additional tax are excluded. Check the listing for shipping to your location.</p>
-  <p class="price-guide-status" id="auction-note" hidden>Bids can change before an auction ends.</p>
   <form class="guide-search" id="guide-search" role="search">
     <label for="search-input">Search listings</label>
     <div class="guide-query">
       <input type="search" id="search-input">
       <button class="guide-primary" type="submit">Search</button>
     </div>
+    <div class="guide-chips">
+      <button type="button" id="auction-toggle" aria-pressed="false">Browse auctions</button>
+    </div>
+    <p class="price-guide-status" id="price-note">Price guidance uses current eBay Buy It Now prices. Shipping and any additional tax are excluded. Check the listing for shipping to your location.</p>
+    <p class="price-guide-status" id="auction-note" hidden>Bids can change before an auction ends. Turn off Browse auctions to return to Buy It Now price guidance.</p>
     <fieldset>
       <legend>Marketplace</legend>
       <div class="guide-options">
@@ -257,6 +257,7 @@ let searchId = 0;
 function setAuctionMode(enabled) {
   auctions = enabled;
   auctionToggle.setAttribute('aria-pressed', String(enabled));
+  $('price-note').hidden = enabled;
   $('auction-note').hidden = !enabled;
   const label = enabled ? 'Bid' : 'Price';
   el.fsort.options[1].textContent = label + ': Low to High';
