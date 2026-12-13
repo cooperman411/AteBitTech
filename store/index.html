@@ -73,11 +73,6 @@
       <input type="search" id="search-input">
       <button class="guide-primary" type="submit">Search</button>
     </div>
-    <div class="guide-chips">
-      <button type="button" id="auction-toggle" aria-pressed="false">Browse auctions</button>
-    </div>
-    <p class="price-guide-status" id="price-note">Price guidance uses current eBay Buy It Now prices. Shipping and any additional tax are excluded. Check the listing for shipping to your location.</p>
-    <p class="price-guide-status" id="auction-note" hidden>Bids can change before an auction ends. Turn off Browse auctions to return to Buy It Now price guidance.</p>
     <fieldset>
       <legend>Marketplace</legend>
       <div class="guide-options">
@@ -153,6 +148,11 @@
         </select>
       </div>
     </div>
+    <div class="guide-chips">
+      <button type="button" id="auction-toggle" aria-pressed="false">Browse auctions</button>
+    </div>
+    <p class="price-guide-status" id="price-note">Price guidance is available for Buy It Now listings only. Shipping and any additional tax are excluded. Check the listing for shipping to your location.</p>
+    <p class="price-guide-status" id="auction-note" hidden>Bids can change before an auction ends. Turn off Browse auctions to return to Buy It Now price guidance.</p>
   </form>
   <div class="guide-chips" id="popular-searches">
     <span>Popular:</span>
