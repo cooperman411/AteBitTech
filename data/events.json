@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12",
+  "lastUpdated": "2026-12-18",
   "events": [
     {
       "id": "retrogamescon-wolfenbuttel-2027-01-30",
@@ -347,6 +347,21 @@
       "scheduleStatus": "confirmed"
     },
     {
+      "id": "retcon-hayes-2027",
+      "name": "RetCon 2027",
+      "category": "both",
+      "continent": "Europe",
+      "startDate": "2027-06-19",
+      "endDate": "2027-06-19",
+      "timeZone": "Europe/London",
+      "city": "Hayes",
+      "subregion": "Middlesex, England",
+      "country": "United Kingdom",
+      "description": "Retro gaming festival with classic consoles and computers to play, talks and a raffle.",
+      "url": "https://www.eventbrite.co.uk/e/retcon-the-retro-gaming-festival-2027-tickets-2006665019090",
+      "scheduleStatus": "confirmed"
+    },
+    {
       "id": "vcf-southwest-2027",
       "name": "Vintage Computer Festival Southwest 2027",
       "category": "computing",
@@ -359,6 +374,21 @@
       "country": "United States",
       "description": "Vintage-technology festival with exhibits, vendors, workshops, talks, an auction, and consignment.",
       "url": "https://www.vcfsw.org/",
+      "scheduleStatus": "confirmed"
+    },
+    {
+      "id": "international-retro-computer-expo-2027",
+      "name": "International Retro Computer Expo 2027",
+      "category": "computing",
+      "continent": "North America",
+      "startDate": "2027-07-09",
+      "endDate": "2027-07-10",
+      "timeZone": "America/New_York",
+      "city": "Hurricane",
+      "subregion": "West Virginia",
+      "country": "United States",
+      "description": "Vintage computing expo with exhibits, talks, gaming and a Saturday auction. Also known as Boatfest.",
+      "url": "https://www.ticketsource.com/ircexpo2027/international-retro-computer-expo-2027/e-ljmmdg",
       "scheduleStatus": "confirmed"
     },
     {
